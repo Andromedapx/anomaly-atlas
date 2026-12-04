@@ -106,6 +106,13 @@ Added 3 December 2026, regional cases missing from the English list (each links 
 - Route 35 / Bahía Blanca, Argentina, 1962: English Wikipedia, "UFO sightings in Argentina".
 Still missing, because no Wikipedia article in any language covers them in enough detail: Boianai (1959), RB-47 (1957), Coyne helicopter (1973), Delphos (1971), Allagash (1976), Cosford (1993) and Dalnegorsk (1986). They need another public source, such as the Condon Report.
 
+Added in v1.2 (more-cases.js), each with its own source:
+- Nazca "mummies" (English Wikipedia, "Jaime Maussan"), Marfa lights, Min Min light, Naga fireball, Brown Mountain lights, Paulding Light, Skinwalker Ranch, Dover Demon, Chupacabra (English Wikipedia articles of those names).
+- Buga sphere, Colombia, 2025: no encyclopedia article yet. Source: Fox News (https://www.foxnews.com/us/scientists-discover-mysterious-sphere-colombia-sparking-ufo-speculation). Marked unverified.
+- "Jellyfish" UAP, Iraq, 2018 (video released 9 January 2024): no encyclopedia article yet. Source: Global News (https://globalnews.ca/news/10216527/jellyfish-ufo-iraq-video-uap). Marked unresolved; the footage is not officially confirmed.
+
+Photos (v1.2): 52 cases have a photo, chosen only when it shows the case, its place, its people or its documents, and only when Wikimedia Commons lists it as public domain or Creative Commons. Artists' impressions and "reconstructions" are left out.
+
 Wikipedia is a tertiary source. For serious work, follow its references to the primary documents.
 
 Hynek classes and evidence tags are Atlas's own reading of each account, for filtering. They describe what was reported, not what was proven.

@@ -1,4 +1,11 @@
-# Anomaly Atlas v1.1
+# Anomaly Atlas v1.2
+
+New in v1.2:
+- **Map legend** (`legend.js`): explains the coloured diamonds, the fanned-out markers and the grey circles (official U.S. archive records). Open by default on wide screens, closed on phones; remembered.
+- **Real photos in the map preview**: hovering a case shows its photo when it has one. 52 cases have a freely licensed photo (public domain or Creative Commons), each credited. No invented or AI-generated pictures.
+- **More cases** (140 in all): Nazca "mummies", Buga sphere, "jellyfish" UAP, Florence 1954, Broad Haven, Utsuro-bune, Trindade Island, Corporal Valdés, Kofu, Tully, Coyame, Route 35, plus famous lights (Marfa, Min Min, Naga fireballs, Brown Mountain, Paulding), Skinwalker Ranch, the Dover Demon and the chupacabra (`more-cases.js`).
+- **Synthetic demo layer retired** from the interface.
+
 
 New in v1.1:
 - **Mission control layout** (screens 1180 px and wider): one screen, no page scroll. Filters sit in a left rail, the map fills the centre with the timeline docked under it, and the case list and dossier share the right column. The official-archive spotlight is below the map in the centre column. "Classic layout" in the header restores the long page; the choice is remembered. Phones and narrow windows keep the stacked layout. (`layout.js`, `mission.css`)

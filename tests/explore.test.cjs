@@ -15,7 +15,7 @@ test('Every archive location is on the map or deliberately left off',()=>{
 
 test('Outcome buckets follow each case status',()=>{
   const outcomeOf=grab('app.js',/const outcomeOf=(status=>[^\n]*?);\n/);
-  global.window={};require('../case-data.js');require('../expanded-cases.js');require('../world-cases.js');
+  global.window={};require('../case-data.js');require('../expanded-cases.js');require('../world-cases.js');require('../more-cases.js');
   const cases=window.ATLAS_CASES,by=k=>cases.filter(c=>outcomeOf(c.status)===k).map(c=>c.id);
   for(const c of cases)if(/^explained/i.test(c.status))assert.equal(outcomeOf(c.status),'explained',c.id);
   assert.ok(by('explained').includes('SRC-PHOENIX-1997'));

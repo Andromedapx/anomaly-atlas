@@ -1,4 +1,4 @@
-/* Case images (v1.0): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
+/* Case images (v1.0, 52 images since v1.2): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
    Each keeps its credit, licence and file page. */
 window.ATLAS_CASE_IMAGES={
 "SRC-EMILCIN-1978": {
@@ -175,5 +175,194 @@ window.ATLAS_CASE_IMAGES={
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:ET_Colares.jpg",
 "caption": "A modern statue in Colares commemorating the sightings"
+},
+"SRC-DRONES-2024": {
+"src": "assets/cases/DRONES-2024.jpg",
+"credit": "Chetsford",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:2024_United_States_drone_sightings_map_(states).png",
+"caption": "Map of states reporting drone sightings, Nov–Dec 2024"
+},
+"SRC-NAZCA-2017": {
+"src": "assets/cases/NAZCA-2017.jpg",
+"credit": "Dimaussan",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wiki_JM.jpg",
+"caption": "Jaime Maussan, who promoted the bodies"
+},
+"SRC-NIMITZ-2004": {
+"src": "assets/cases/NIMITZ-2004.jpg",
+"credit": "United States Navy",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+"caption": "A frame from the FLIR1 video released by the U.S. government"
+},
+"SRC-SKINWALKER": {
+"src": "assets/cases/SKINWALKER.jpg",
+"credit": "Paul from USA",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Skinwalker_Ranch_(10393732103).jpg",
+"caption": "Skinwalker Ranch"
+},
+"SRC-ILKLEY-1987": {
+"src": "assets/cases/ILKLEY-1987.jpg",
+"credit": "TJBlackwell",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ilkley_Moor.jpg",
+"caption": "Ilkley Moor"
+},
+"SRC-MALMSTROM-1967": {
+"src": "assets/cases/MALMSTROM-1967.jpg",
+"credit": "Chitrapa",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Minuteman_III_Launch_Control.JPG",
+"caption": "A Minuteman launch control centre like Malmstrom’s"
+},
+"SRC-LEADMASKS-1966": {
+"src": "assets/cases/LEADMASKS-1966.jpg",
+"credit": "Brazilian government",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Manoel_Pereira_da_Cruz_e_Miguel_Jos%C3%A9_Viana.jpg",
+"caption": "Manoel Pereira da Cruz and Miguel José Viana"
+},
+"SRC-PAULDING": {
+"src": "assets/cases/PAULDING.jpg",
+"credit": "Flivver 99 at English Wikipedia",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Paulding_Light.JPG",
+"caption": "The Paulding Light, photographed in 2007"
+},
+"SRC-WALTON-1975": {
+"src": "assets/cases/WALTON-1975.jpg",
+"credit": "SMG2019",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Travis_Walton_2019_(cropped).jpg",
+"caption": "Travis Walton in 2019"
+},
+"SRC-MARFA": {
+"src": "assets/cases/MARFA.jpg",
+"credit": "Jon Hanson from Vienna, VA, USA",
+"license": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marfa_Mystery_Light_(cropped_twice).jpg",
+"caption": "A Marfa light seen from the viewing platform"
+},
+"SRC-KLARER-1956": {
+"src": "assets/cases/KLARER-1956.jpg",
+"credit": "Lithium81",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Champagne_Castle.jpg",
+"caption": "Cathkin Peak and Champagne Castle, Drakensberg"
+},
+"SRC-MARIANA-1950": {
+"src": "assets/cases/MARIANA-1950.jpg",
+"credit": "parkerdonaldmusic",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Nick_Mariana_UFO_Footage_1950_Great_Falls_Montana.webm",
+"caption": "Nick Mariana, who filmed the objects in 1950"
+},
+"SRC-FLIGHT105-1947": {
+"src": "assets/cases/FLIGHT105-1947.jpg",
+"credit": "Acme Newspictures",
+"license": "Public domain",
+"page": "https://en.wikipedia.org/wiki/File:Kenneth_Arnold,_Emil_J_Smith,_and_Ralph_Stephens.png",
+"caption": "Kenneth Arnold with Flight 105 crew Emil Smith and Ralph Stephens"
+},
+"SRC-BROWNMOUNTAIN": {
+"src": "assets/cases/BROWNMOUNTAIN.jpg",
+"credit": "Thomson200",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Brown_Mountain,_North_Carolina_viewed_from_Beacon_Heights,_October_2016.jpg",
+"caption": "Brown Mountain from Beacon Heights"
+},
+"SRC-UTSUROBUNE-1803": {
+"src": "assets/cases/UTSUROBUNE-1803.jpg",
+"credit": "From “Hyoryu-ki-shu (Archives of Castaways)”",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Utsuro-Bune-Manjud%C5%8D-Drifted-Ashore-on_Fief-of-Lord-Ogasawara.png",
+"caption": "A 19th-century drawing of the hollow boat"
+},
+"SRC-CLONMACNOISE-740": {
+"src": "assets/cases/CLONMACNOISE-740.jpg",
+"credit": "Joseph Mischyshyn",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Clonmacnoise_-_Cathedral_Interior_-_view_to_East_-_geograph.org.uk_-_3017641.jpg",
+"caption": "Clonmacnoise cathedral"
+},
+"SRC-NAGA": {
+"src": "assets/cases/NAGA.jpg",
+"credit": "J A Forbes",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Beung_Fai_Phraya_Nag_(187)_ball.JPG",
+"caption": "A Naga fireball rising over the Mekong"
+},
+"SRC-MINMIN": {
+"src": "assets/cases/MINMIN.jpg",
+"credit": "www.gondwananet.com",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Min-min-light-sign-boulia-outback-queensland-australia.jpg",
+"caption": "The Min Min light sign at Boulia"
+},
+"SRC-BROADHAVEN-1977": {
+"src": "assets/cases/BROADHAVEN-1977.jpg",
+"credit": "Celuici",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Broad_Haven,_Pembrokeshire,_May_2024.jpg",
+"caption": "Broad Haven, Pembrokeshire"
+},
+"SRC-TRINDADE-1958": {
+"src": "assets/cases/TRINDADE-1958.jpg",
+"credit": "Almiro baraúna",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:2009-10-02_Ilha_da_Trindade_135.jpg",
+"caption": "One of Almiro Baraúna’s 1958 photographs"
+},
+"SRC-SOCORRO-1964": {
+"src": "assets/cases/SOCORRO-1964.jpg",
+"credit": "JMK",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lonnie_Zamora-tuig_van_24_April_1964_te_Secorro,_NM,_a.jpg",
+"caption": "A model of the craft Zamora described"
+},
+"SRC-BELGIUM-1990": {
+"src": "assets/cases/BELGIUM-1990.jpg",
+"credit": "J.S. Henrardi",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:TriangleBelgium1990.jpg",
+"caption": "The 1990 Petit-Rechain photo; its maker said in 2011 that he faked it"
+},
+"SRC-EXETER-1965": {
+"src": "assets/cases/EXETER-1965.jpg",
+"credit": "United States Air Force",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Incident_at_Exeter_map.png",
+"caption": "Hand-drawn map from the Project Blue Book file"
+},
+"SRC-MANTELL-1948": {
+"src": "assets/cases/MANTELL-1948.jpg",
+"credit": "Kentucky National Guard",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Kentucky_National_Guard_portrait_of_Captain_Thomas_F._Mantell_Jr.jpg",
+"caption": "Captain Thomas F. Mantell Jr."
+},
+"SRC-KINROSS-1953": {
+"src": "assets/cases/KINROSS-1953.jpg",
+"credit": "Gordheath at English Wikipedia",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:GeneMonclaT33atTruaxField.jpg",
+"caption": "Lt. Felix Moncla beside a T-33 at Truax Field, 1953"
+},
+"SRC-AZTEC-1948": {
+"src": "assets/cases/AZTEC-1948.jpg",
+"credit": "Feoffer, (original photograph by David Mathias, Denver Post)",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Aztec-hoax-pic.png",
+"caption": "Frank Scully and Silas Newton demonstrating a \"device\""
+},
+"SRC-LEVELLAND-1957": {
+"src": "assets/cases/LEVELLAND-1957.jpg",
+"credit": "Project Blue Book",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Project_Blue_Book_report_-_1957-11-7229541-VicinityLevelland-Texas.pdf",
+"caption": "First page of the Project Blue Book Levelland file"
 }
 };

@@ -43,7 +43,7 @@
       const id = p.get('case'), r = id && window.ATLAS_FIND_REPORT(id);
       // A bare #case=ID link: open on that case, as "Focus on map" would.
       if (r && [...p.keys()].length === 1) { window.ATLAS_FOCUS_CASE(r.id); return 'case'; }
-      state.layer = p.get('layer') === 'demo' ? 'demo' : 'official';
+      state.layer = 'official'; // The synthetic demo layer was retired in v1.2.
       const official = state.layer === 'official';
       state.cats = new Set((p.get('cats') || '').split(',').filter(c => categories[c]));
       state.query = (p.get('q') || '').toLowerCase().trim(); $('search').value = state.query;
