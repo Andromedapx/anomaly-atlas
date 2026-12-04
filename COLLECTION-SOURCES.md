@@ -119,3 +119,8 @@ Hynek classes and evidence tags are Atlas's own reading of each account, for fil
 
 
 Images: 25 public-domain or freely licensed files (CC0, CC BY, CC BY-SA) from Wikimedia Commons, stored as small thumbnails in assets/cases with credit, licence and file-page link (case-images.js). Non-free and generic images were left out.
+
+
+## v1.4 additions
+
+49 entries in `strange-cases.js`, each citing its English Wikipedia article (all links checked to resolve). Photos are each article’s lead image where it is public domain, CC0, CC BY or CC BY-SA and shows the real place, object or document. Artist’s impressions (Orang pendek, Loveland frog), a photo of the Somerton Man’s body, a photo of the Rosenheim secretary, and a sign from the wrong county (Bodmin) were deliberately left out.

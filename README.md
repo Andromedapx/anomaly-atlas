@@ -1,4 +1,11 @@
-# Anomaly Atlas v1.3
+# Anomaly Atlas v1.4
+
+New in v1.4 (`strange-cases.js`):
+- **Ancient enigmas**, a fifth category (terracotta, pyramid icon): 17 sites wrapped in mystery claims, including Puma Punku, Nazca Lines, Sacsayhuamán, Marcahuasi, Teotihuacan, Giza, the Bosnian “pyramids”, Ġgantija (the Maltese giants legend), the Ħal Saflieni Hypogeum, Malta’s cart ruts, Göbekli Tepe, Baalbek, the Antikythera mechanism, Stonehenge, Yonaguni, the moai and Gunung Padang. Undated unless a claim has a date; each states the archaeological finding.
+- **12 cryptids, 8 hauntings, 11 unexplained cases** and Operation Highjump, each from its English Wikipedia article.
+- 37 more freely licensed photos (93 in all). Artist’s impressions were left out.
+- Play history runs about a third slower. Intro line now reads “Keep an open mind.”
+
 
 New in v1.3:
 - **Seven more classic cases** (147 in all): Boianai 1959, RB-47 1957, Coyne helicopter 1973, Delphos 1971, Allagash 1976, Cosford 1993 and Dalnegorsk (Height 611) 1986. Sources: the Condon Report, local news (Richland Source, High Plains Public Radio) and the Russian Wikipedia.

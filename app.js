@@ -1,7 +1,7 @@
 'use strict';
 const demoReports=window.ATLAS_REPORTS.map(r=>({...r,synthetic:true,year:2026}));
 const realCases=window.ATLAS_CASES;
-const categories={uap:{label:'UFO / UAP',color:'#9ed9c0'},cryptid:{label:'Cryptid',color:'#d7b77a'},paranormal:{label:'Paranormal',color:'#b5a2dc'},unexplained:{label:'Unexplained',color:'#7faecb'}};
+const categories={uap:{label:'UFO / UAP',color:'#9ed9c0'},cryptid:{label:'Cryptid',color:'#d7b77a'},paranormal:{label:'Paranormal',color:'#b5a2dc'},unexplained:{label:'Unexplained',color:'#7faecb'},ancient:{label:'Ancient enigmas',color:'#e39a7b'}};
 const camera=new window.AtlasCamera();
 // Outcome buckets come from each case's status line. Order matters: "Explained · … (disputed)" counts as explained.
 const outcomes={explained:{label:'Explained',color:'#86c47c'},disputed:{label:'Disputed',color:'#e0b45c'},unresolved:{label:'Unresolved',color:'#e47f6c'},claim:{label:'Claims & folklore',color:'#a99ad8'}};
@@ -149,7 +149,7 @@ function playStep(){const stops=timeStops(),i=stopIndex(stops,state.cutoff);if(i
   render();if(i+1>=stops.length-1)stopPlay();}
 function startPlay(){const stops=timeStops();if(stopIndex(stops,state.cutoff)>=stops.length-1){state.cutoff=stops[0].v;freshUntil.clear();const now=performance.now();for(const r of filtered())if((r.synthetic?r.day:r.year)!==null)freshUntil.set(r.id,now);render();}
   $('playTimeline').classList.remove('play-cta');$('playTimeline').innerHTML='❚❚ Pause';$('playTimeline').setAttribute('aria-pressed','true');
-  playTimer=setInterval(playStep,state.layer!=='official'?320:state.decade?1200:110);}
+  playTimer=setInterval(playStep,state.layer!=='official'?320:state.decade?1500:150);}
 $('playTimeline').addEventListener('click',()=>playTimer?stopPlay():startPlay());
 function applyCamera(){state.zoom=camera.zoom;$('map').setAttribute('viewBox',camera.view().join(' '));placeMarkers();window.dispatchEvent(new Event('atlas:camera'));$('map').classList.toggle('can-pan',camera.zoom>1.001);$('zoomIn').disabled=camera.zoom>=camera.maxZoom-.001;$('zoomOut').disabled=camera.zoom<=1.001;if($('zoomReadout'))$('zoomReadout').textContent=camera.zoom.toFixed(1)+'×';if($('mapHint'))$('mapHint').textContent=camera.zoom>1.001?'Drag to pan · Home restores the world':'Zoom in, then drag to explore';}
 function zoomBy(delta){camera.zoomTo(camera.zoom+delta);applyCamera();}

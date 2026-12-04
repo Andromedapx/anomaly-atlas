@@ -1,4 +1,4 @@
-/* Case images (v1.0, 56 images since v1.3): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
+/* Case images (v1.0, 93 images since v1.4): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
    Each keeps its credit, licence and file page. */
 window.ATLAS_CASE_IMAGES={
 "SRC-EMILCIN-1978": {
@@ -392,5 +392,264 @@ window.ATLAS_CASE_IMAGES={
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:Dalnegorsk_center.jpg",
 "caption": "Dalnegorsk, the town beside Height 611"
+},
+"SRC-PATTERSON-1967": {
+"src": "assets/cases/PATTERSON-1967.jpg",
+"credit": "Roger Patterson and Robert Gimlin",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Patterson_Gimlin_Bigfoot.jpg",
+"caption": "Frame 352 of the Patterson–Gimlin film"
+},
+"SRC-JERSEYDEVIL-1909": {
+"src": "assets/cases/JERSEYDEVIL-1909.jpg",
+"credit": "Vectorized by Kj1595",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Jersey_Devil.svg",
+"caption": "A Jersey Devil cartoon from the 1909 press"
+},
+"SRC-GEVAUDAN-1764": {
+"src": "assets/cases/GEVAUDAN-1764.jpg",
+"credit": "\"AF\"",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Gevaudanwolf.jpg",
+"caption": "An engraving of the Beast, London Magazine, 1765"
+},
+"SRC-OGOPOGO": {
+"src": "assets/cases/OGOPOGO.jpg",
+"credit": "Hamedog at English Wikipedia; cropped by Beyond My Ken (talk) 18:39, 26 Septembe",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:OgoPogo_crop.jpg",
+"caption": "An Ogopogo statue in Kelowna"
+},
+"SRC-CHAMP-1977": {
+"src": "assets/cases/CHAMP-1977.jpg",
+"credit": "Sandra Mansi",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mansi_Photograph_(cropped).jpg",
+"caption": "Sandra Mansi’s 1977 photograph"
+},
+"SRC-THYLACINE": {
+"src": "assets/cases/THYLACINE.jpg",
+"credit": "E.J. Keller",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Thylacinus_cropped.png",
+"caption": "Thylacines in a zoo, photographed by E.J. Keller"
+},
+"SRC-YOWIE": {
+"src": "assets/cases/YOWIE.jpg",
+"credit": "Seo75",
+"license": "CC BY 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Yowie-statue-Kilcoy-Queensland.JPG",
+"caption": "A wooden Yowie statue in Kilcoy, Queensland"
+},
+"SRC-OWLMAN-1976": {
+"src": "assets/cases/OWLMAN-1976.jpg",
+"credit": "Kym Moore Uploaded by Fibberwikkle at en.wikipedia",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mawnan_Church.jpg",
+"caption": "Mawnan church"
+},
+"SRC-ENFIELD-1977": {
+"src": "assets/cases/ENFIELD-1977.jpg",
+"credit": "Mx. Granger",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:284_Green_Street,_Enfield.jpg",
+"caption": "284 Green Street, Enfield"
+},
+"SRC-BORLEY-1929": {
+"src": "assets/cases/BORLEY-1929.jpg",
+"credit": "Unknown author",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:BorleyRectory1892.jpg",
+"caption": "Borley Rectory before the 1939 fire"
+},
+"SRC-COCKLANE-1762": {
+"src": "assets/cases/COCKLANE-1762.jpg",
+"credit": "Unknown (not noted in book), the Office of the National Illustrated Library no l",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Cock_lane_ghost.png",
+"caption": "Cock Lane, from an 1852 book on popular delusions"
+},
+"SRC-FOXSISTERS-1848": {
+"src": "assets/cases/FOXSISTERS-1848.jpg",
+"credit": "N. Currier (Firm)",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mrs._Fish_and_the_Misses_Fox_LCCN2002710596_(cropped).jpg",
+"caption": "The Fox sisters with their elder sister, Currier lithograph"
+},
+"SRC-WINCHESTER": {
+"src": "assets/cases/WINCHESTER.jpg",
+"credit": "The wub",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Winchester_Mystery_House_2023-07-17_02.jpg",
+"caption": "The Winchester Mystery House"
+},
+"SRC-MARYCELESTE-1872": {
+"src": "assets/cases/MARYCELESTE-1872.jpg",
+"credit": "Unconfirmed, possibly Honore Pellegrin (1800–c.1870). This speculative attributi",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861_(cropped).jpg",
+"caption": "The ship as Amazon, painted in 1861"
+},
+"SRC-FLANNAN-1900": {
+"src": "assets/cases/FLANNAN-1900.jpg",
+"credit": "JJM",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg",
+"caption": "Flannan Isles Lighthouse"
+},
+"SRC-DEVILSFOOTPRINTS-1855": {
+"src": "assets/cases/DEVILSFOOTPRINTS-1855.jpg",
+"credit": "English Papers 1855",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Devonshire_Devil_Prints_1855.jpg",
+"caption": "The footprints as printed in the 1855 papers"
+},
+"SRC-VOYNICH": {
+"src": "assets/cases/VOYNICH.jpg",
+"credit": "Unknown author",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+"caption": "A page of the Voynich manuscript"
+},
+"SRC-FLIGHT19-1945": {
+"src": "assets/cases/FLIGHT19-1945.jpg",
+"credit": "Lt. Comdr. Horace Bristol, U.S. Navy photo 80-G-427475",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk,_Virginia_(USA),_on_1_September_1942_(80-G-427475).jpg",
+"caption": "Navy TBF Avengers like those of Flight 19"
+},
+"SRC-WOOLPIT": {
+"src": "assets/cases/WOOLPIT.jpg",
+"credit": "Rod Bacon",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:WoolpitSign.jpg",
+"caption": "The Woolpit village sign"
+},
+"SRC-PUMAPUNKU": {
+"src": "assets/cases/PUMAPUNKU.jpg",
+"credit": "Brattarb",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Puma_Punku14.JPG",
+"caption": "Cut stones at Puma Punku"
+},
+"SRC-NAZCALINES": {
+"src": "assets/cases/NAZCALINES.jpg",
+"credit": "Diego Delso",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_49.JPG",
+"caption": "“The Monkey” from the air"
+},
+"SRC-SACSAYHUAMAN": {
+"src": "assets/cases/SACSAYHUAMAN.jpg",
+"credit": "Diego Delso",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n,_Cusco,_Per%C3%BA,_2015-07-31,_DD_27.JPG",
+"caption": "The walls of Sacsayhuamán"
+},
+"SRC-MARCAHUASI": {
+"src": "assets/cases/MARCAHUASI.jpg",
+"credit": "Arístides Herrera Cuntti at Spanish Wikipedia",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marcahuasi1.jpg",
+"caption": "A wind-carved “head” at Marcahuasi"
+},
+"SRC-TEOTIHUACAN": {
+"src": "assets/cases/TEOTIHUACAN.jpg",
+"credit": "Hdlrosa",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+"caption": "Teotihuacan"
+},
+"SRC-GIZA": {
+"src": "assets/cases/GIZA.jpg",
+"credit": "Douwe C. van der Zee",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+"caption": "The Pyramid of Khufu, 2023"
+},
+"SRC-BOSNIANPYRAMIDS-2005": {
+"src": "assets/cases/BOSNIANPYRAMIDS-2005.jpg",
+"credit": "TheBIHLover",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bosnian_Sun_Pyramid_Lookout.jpg",
+"caption": "Visočica hill, sold as the “Sun Pyramid”"
+},
+"SRC-GGANTIJA": {
+"src": "assets/cases/GGANTIJA.jpg",
+"credit": "FritzPhotography",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ggantija_Temple_on_Gozo.jpg",
+"caption": "Ġgantija temples, Gozo"
+},
+"SRC-HYPOGEUM": {
+"src": "assets/cases/HYPOGEUM.jpg",
+"credit": "Richard Ellis",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Photo_Ellis_Hal_Salflieni.jpg",
+"caption": "Inside the Hypogeum, before 1910"
+},
+"SRC-CARTRUTS": {
+"src": "assets/cases/CARTRUTS.jpg",
+"credit": "Lysy",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Misrah_Ghar_il-Kbir_5.jpg",
+"caption": "Cart ruts at Misraħ Għar il-Kbir"
+},
+"SRC-GOBEKLI": {
+"src": "assets/cases/GOBEKLI.jpg",
+"credit": "Teomancimit",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+"caption": "Pillars at Göbekli Tepe"
+},
+"SRC-BAALBEK": {
+"src": "assets/cases/BAALBEK.jpg",
+"credit": "Lodo from Moscow, Russia",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg",
+"caption": "The Temple of Bacchus, Baalbek"
+},
+"SRC-ANTIKYTHERA": {
+"src": "assets/cases/ANTIKYTHERA.jpg",
+"credit": "Logg Tandy",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+"caption": "Fragment A of the mechanism"
+},
+"SRC-STONEHENGE": {
+"src": "assets/cases/STONEHENGE.jpg",
+"credit": "garethwiscombe",
+"license": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+"caption": "Stonehenge"
+},
+"SRC-YONAGUNI": {
+"src": "assets/cases/YONAGUNI.jpg",
+"credit": "Melkov",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Yonaguni_Monument_Terraces_midpart_NWW.jpg",
+"caption": "The “main terrace” of the Yonaguni formation"
+},
+"SRC-MOAI": {
+"src": "assets/cases/MOAI.jpg",
+"credit": "Ian Sewell",
+"license": "CC BY 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG",
+"caption": "Restored moai at Ahu Tongariki"
+},
+"SRC-GUNUNGPADANG": {
+"src": "assets/cases/GUNUNGPADANG.jpg",
+"credit": "RaiyaniM",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Situs_Megalitikum_Gunung_Padang_Cianjur.jpg",
+"caption": "Terraces at Gunung Padang"
+},
+"SRC-OAKISLAND-1795": {
+"src": "assets/cases/OAKISLAND-1795.jpg",
+"credit": "inknown",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Moneypit-1-.jpg",
+"caption": "An early drawing of the Money Pit"
 }
 };
