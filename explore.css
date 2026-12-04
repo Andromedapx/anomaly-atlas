@@ -147,3 +147,10 @@
   .tour-card{position:static;width:auto;margin:10px 12px;box-shadow:none}
   .feed-tools{flex-wrap:wrap;justify-content:flex-end}
 }
+/* v1.1.1: Play is the timeline's main action, so it is a filled button with a soft pulse until first used. */
+#playTimeline{color:var(--bg);background:var(--mint);border-color:var(--mint);font-weight:650;font-size:11.5px;padding:7px 15px;min-width:118px;letter-spacing:.2px;position:relative}
+#playTimeline:hover{background:#b9e8d3;color:var(--bg)}
+#playTimeline[aria-pressed=true]{color:var(--mint);background:transparent;border-color:var(--mint);box-shadow:0 0 0 3px #9ed9c022}
+#playTimeline.play-cta{animation:play-pulse 2.6s ease-out infinite}
+@keyframes play-pulse{0%{box-shadow:0 0 0 0 #9ed9c066}70%{box-shadow:0 0 0 9px #9ed9c000}100%{box-shadow:0 0 0 0 #9ed9c000}}
+@media(prefers-reduced-motion:reduce){#playTimeline.play-cta{animation:none;box-shadow:0 0 0 3px #9ed9c033}}

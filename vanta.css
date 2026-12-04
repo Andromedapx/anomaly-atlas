@@ -241,3 +241,9 @@ html[data-theme=vanta] .tour-button:hover{background:#e1e1e1}
 html[data-theme=vanta] .tour-card{background:#0d0d0df2;border:1px solid #535353;box-shadow:0 12px 40px #000000aa}
 html[data-theme=vanta] .tour-progress{background:#1e1e1e}
 html[data-theme=vanta] .tour-card p{color:#bebebe}
+html[data-theme=vanta] #playTimeline:hover{background:#e1e1e1}
+html[data-theme=vanta] #playTimeline[aria-pressed=true]{box-shadow:0 0 0 3px #9ed9c022}
+html[data-theme=vanta] 70%{box-shadow:0 0 0 9px #9ed9c000}
+html[data-theme=vanta] 100%{box-shadow:0 0 0 0 #9ed9c000}
+html[data-theme=vanta] }
+@media(prefers-reduced-motion:reduce){box-shadow:0 0 0 3px #9ed9c033}

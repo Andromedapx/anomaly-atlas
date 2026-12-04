@@ -21,3 +21,8 @@ html[data-theme=vanta] .status-dot{background:#d1d1d1;box-shadow:0 0 9px #d1d1d1
 html[data-theme=vanta] ::selection{background:#ffffff30}
 html[data-theme=vanta] dialog::backdrop{background:#000000e0}
 .vanta-swatch{background:#000;border-color:#777!important}
+html[data-theme=vanta] #playTimeline{background:#e6e6e6;border-color:#e6e6e6;color:#050505}
+html[data-theme=vanta] #playTimeline:hover{background:#fff}
+html[data-theme=vanta] #playTimeline[aria-pressed=true]{background:transparent;color:#ededed;border-color:#d1d1d1;box-shadow:0 0 0 3px #ffffff1c}
+html[data-theme=vanta] #playTimeline.play-cta{animation-name:play-pulse-vanta}
+@keyframes play-pulse-vanta{0%{box-shadow:0 0 0 0 #ffffff55}70%{box-shadow:0 0 0 9px #ffffff00}100%{box-shadow:0 0 0 0 #ffffff00}}

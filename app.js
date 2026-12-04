@@ -142,13 +142,13 @@ $('colorByOutcome').addEventListener('change',e=>{state.colorBy=e.target.checked
 $('decadeMode').addEventListener('click',()=>{const wasPlaying=!!playTimer;stopPlay();const year=state.cutoff;state.decade=!state.decade;const s=timeStops();state.cutoff=state.decade?s[s.findIndex(x=>year<=x.to)]?.v??s[s.length-1].v:Math.min(year,window.ATLAS_YEARS.max);render();if(wasPlaying)startPlay();});
 // Play sweeps the slider forward one stop at a time. Cases that come into view pulse, and the newest one is selected.
 let playTimer=null;
-function stopPlay(){if(!playTimer)return;clearInterval(playTimer);playTimer=null;$('playTimeline').innerHTML='▶ Play';$('playTimeline').setAttribute('aria-pressed','false');}
+function stopPlay(){if(!playTimer)return;clearInterval(playTimer);playTimer=null;$('playTimeline').innerHTML='▶ Play history';$('playTimeline').setAttribute('aria-pressed','false');}
 function playStep(){const stops=timeStops(),i=stopIndex(stops,state.cutoff);if(i>=stops.length-1){stopPlay();return;}const lo=stops[i].v+1,next=stops[i+1];state.cutoff=next.v;
   const arrivals=activeReports().filter(r=>{const v=r.synthetic?r.day:r.year;return v!==null&&v>=lo&&v<=next.to&&matches(r);}).sort((a,b)=>(a.synthetic?a.day:a.year)-(b.synthetic?b.day:b.year));
   const now=performance.now();for(const r of arrivals)freshUntil.set(r.id,now);if(arrivals.length){state.selected=arrivals[arrivals.length-1].id;state.archiveSpot=null;}
   render();if(i+1>=stops.length-1)stopPlay();}
 function startPlay(){const stops=timeStops();if(stopIndex(stops,state.cutoff)>=stops.length-1){state.cutoff=stops[0].v;freshUntil.clear();const now=performance.now();for(const r of filtered())if((r.synthetic?r.day:r.year)!==null)freshUntil.set(r.id,now);render();}
-  $('playTimeline').innerHTML='❚❚ Pause';$('playTimeline').setAttribute('aria-pressed','true');
+  $('playTimeline').classList.remove('play-cta');$('playTimeline').innerHTML='❚❚ Pause';$('playTimeline').setAttribute('aria-pressed','true');
   playTimer=setInterval(playStep,state.layer!=='official'?320:state.decade?1200:110);}
 $('playTimeline').addEventListener('click',()=>playTimer?stopPlay():startPlay());
 function applyCamera(){state.zoom=camera.zoom;$('map').setAttribute('viewBox',camera.view().join(' '));placeMarkers();window.dispatchEvent(new Event('atlas:camera'));$('map').classList.toggle('can-pan',camera.zoom>1.001);$('zoomIn').disabled=camera.zoom>=camera.maxZoom-.001;$('zoomOut').disabled=camera.zoom<=1.001;if($('zoomReadout'))$('zoomReadout').textContent=camera.zoom.toFixed(1)+'×';if($('mapHint'))$('mapHint').textContent=camera.zoom>1.001?'Drag to pan · Home restores the world':'Zoom in, then drag to explore';}
