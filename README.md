@@ -1,4 +1,10 @@
-# Anomaly Atlas v1.4
+# Anomaly Atlas v1.5
+
+New in v1.5 (`scp.js`, `scp-layer.js`, `scp.css`):
+- **Fiction · SCP layer**, off by default: 17 SCP Foundation entries as dashed hexagons, coloured by object class. Clicking opens a classified-file card stamped FICTION. Never counted with real cases, filters, tour, exports or Surprise me.
+- Licensing: SCP Wiki content is CC BY-SA 3.0. Summaries are our own words; each card credits the article authors and links the article. Images are used only where the article’s licensing box lists a free licence (CC BY-SA, CC BY, CC0, public domain); each is credited. Entries without one get an original “censored” drawing made in SVG by this site (no SCP art copied, blurred or covered).
+- Locations: from the story where given; region-only or estimated otherwise, and labelled as such.
+
 
 New in v1.4 (`strange-cases.js`):
 - **Ancient enigmas**, a fifth category (terracotta, pyramid icon): 17 sites wrapped in mystery claims, including Puma Punku, Nazca Lines, Sacsayhuamán, Marcahuasi, Teotihuacan, Giza, the Bosnian “pyramids”, Ġgantija (the Maltese giants legend), the Ħal Saflieni Hypogeum, Malta’s cart ruts, Göbekli Tepe, Baalbek, the Antikythera mechanism, Stonehenge, Yonaguni, the moai and Gunung Padang. Undated unless a claim has a date; each states the archaeological finding.

@@ -1,0 +1,65 @@
+'use strict';
+/* SCP Foundation fiction layer (v1.5). The SCP Foundation is a collaborative FICTION project; nothing
+   here is a real report. Summaries are our own words. Text and images from the SCP Wiki are licensed
+   CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); each entry credits its article
+   authors and each image its creator, as listed in the article's own licensing box. Entries without a
+   freely licensed image get an original "censored" graphic drawn by this site.
+   loc: 'story' = the article names the place; 'region' = the article names a region or state only;
+   'estimate' = the article gives no place, so the marker is a guess and says so. */
+window.ATLAS_SCP_LICENSE = { name: 'CC BY-SA 3.0', url: 'https://creativecommons.org/licenses/by-sa/3.0/' };
+window.ATLAS_SCP = [
+  { n: '049', name: 'The Plague Doctor', cls: 'Euclid', place: 'Montauban, southern France', lat: 44.017, lon: 1.355, loc: 'story',
+    text: 'A figure in a beaked plague-doctor mask who believes he is curing a “Pestilence” only he can sense. His touch kills, and the patients he “operates” on get up again.',
+    authors: 'Gabriel Jade; rewritten by djkaktus and Gabriel Jade',
+    img: { src: 'assets/scp/SCP-049.jpg', credit: 'Jadeitor', license: 'CC BY-SA 3.0' } },
+  { n: '087', name: 'The Stairwell', cls: 'Euclid', place: 'A university campus (name redacted)', lat: 42.37, lon: -71.11, loc: 'estimate',
+    text: 'An unlit staircase on a college campus that goes down and never ends. Explorers hear a child calling for help from below, and a face that is always a little closer.',
+    authors: 'Zaeyde', img: { src: 'assets/scp/SCP-087.jpg', credit: 'CityToast', license: 'CC BY-SA 3.0' } },
+  { n: '096', name: 'The “Shy Guy”', cls: 'Euclid', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A pale, gaunt humanoid that is calm until someone sees its face, even in a photo. Then it screams, and travels any distance, through anything, to reach whoever looked.',
+    authors: 'Dr Dan', censor: 'VISUAL HAZARD', shape: 'figure' },
+  { n: '106', name: 'The Old Man', cls: 'Keter', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A rotting, elderly-looking figure that walks through walls, corroding what it touches, and drags its victims into a “pocket dimension” of its own.',
+    authors: 'Dr Gears', img: { src: 'assets/scp/SCP-106.jpg', credit: 'Klay Abele (MrKlay), “Emergence”', license: 'CC BY-SA 3.0' } },
+  { n: '169', name: 'The Leviathan', cls: 'Keter', place: 'Southern Atlantic, possibly around the tip of South America', lat: -52, lon: -50, loc: 'region',
+    text: 'A sea creature so vast that a whole archipelago may sit on its back. Sailors’ legends of the Leviathan turn out to be understatements.',
+    authors: 'unknown author (listed as such by the SCP Wiki)',
+    img: { src: 'assets/scp/SCP-169.jpg', credit: 'NOAA (the real “Bloop” recording, used in the article)', license: 'Public domain' } },
+  { n: '173', name: 'The Sculpture', cls: 'Euclid', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A concrete statue that cannot move while anyone is looking at it. Blink, and it moves. The very first SCP article, from 2007. Its famous photo is not shown: the sculptor never licensed it.',
+    authors: 'Moto42', censor: 'IMAGE WITHHELD', shape: 'statue' },
+  { n: '261', name: 'Pan-dimensional Vending Machine', cls: 'Safe', place: 'Back alley in Yokohama, Japan', lat: 35.444, lon: 139.638, loc: 'story',
+    text: 'A black vending machine found behind a Yokohama shopping centre. Put in yen and it gives you something: sometimes a drink, sometimes something nobody can identify.',
+    authors: 'Dr Gears', censor: 'OUT OF ORDER', shape: 'machine' },
+  { n: '682', name: 'Hard-to-Destroy Reptile', cls: 'Keter', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A huge reptile-like creature that hates all life and regrows from almost nothing. The standing order is to find a way to kill it. Nothing has worked.',
+    authors: 'Dr Gears and Epic Phail Spy',
+    img: { src: 'assets/scp/SCP-682.jpg', credit: 'OccultistMave, from a photo by Paxson Woelber (CC BY 2.0)', license: 'CC BY-SA 3.0' } },
+  { n: '914', name: 'The Clockworks', cls: 'Safe', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A room-sized clockwork machine with an intake booth, an output booth and a dial from “Rough” to “Very Fine”. What comes out is what went in, “refined”, rarely as expected.',
+    authors: 'Dr Gears', img: { src: 'assets/scp/SCP-914.jpg', credit: 'Thomas Claveirole, “Gears”', license: 'CC BY-SA 2.0' } },
+  { n: '999', name: 'The Tickle Monster', cls: 'Safe', place: 'Site-19 (never located in the stories)', lat: 38.6, lon: -98.9, loc: 'estimate',
+    text: 'A friendly blob of orange jelly that smells nice and cheers people up, mostly by tickling them. A rare SCP that is good news.',
+    authors: 'ProfSnider', censor: 'CLEARANCE: HUGS ONLY', shape: 'blob' },
+  { n: '1000', name: 'Bigfoot', cls: 'Keter', place: 'Pacific Northwest, North America', lat: 46.5, lon: -121.6, loc: 'region',
+    text: 'In this story Bigfoot is real: an intelligent ape that shared the world with early humans, and that the Foundation keeps hidden for reasons that get darker as you read.',
+    authors: 'thedeadlymoose', img: { src: 'assets/scp/SCP-1000.jpg', credit: 'S D Locke, from images by Waldo93 (Pixabay, CC0) and Tim Evanson (CC BY-SA 2.0)', license: 'CC BY-SA 3.0' } },
+  { n: '1730', name: 'What Happened to Site-13?', cls: 'Neutralized', place: 'Big Bend Ranch State Park, Texas', lat: 29.47, lon: -103.95, loc: 'story',
+    text: 'A Foundation facility turns up in a Texas state park, though the records say Site-13 was never built. Inside: warnings scrawled on the walls and the same question, over and over.',
+    authors: 'djkaktus', img: { src: 'assets/scp/SCP-1730.jpg', credit: 'djkaktus', license: 'CC BY-SA 3.0' } },
+  { n: '1983', name: 'Doorway to Nowhere', cls: 'Keter', place: 'Abandoned farmhouse, Wyoming (county redacted)', lat: 43.0, lon: -107.5, loc: 'region',
+    text: 'A farmhouse abandoned since 1968, whose front door opens onto nothing. Things come out of it. The agents who went in did not.',
+    authors: 'DrEverettMann', censor: 'DATA EXPUNGED', shape: 'door' },
+  { n: '2000', name: 'Deus Ex Machina', cls: 'Thaumiel', place: 'Yellowstone National Park, Wyoming', lat: 44.6, lon: -110.5, loc: 'story',
+    text: 'Behind a disused ranger station in Yellowstone lies a facility built to restart human civilisation if the world ends. It has been used before.',
+    authors: 'HammerMaiden', img: { src: 'assets/scp/SCP-2000.jpg', credit: 'Colin Grice and HammerMaiden', license: 'CC BY-SA 3.0' } },
+  { n: '2316', name: 'Field Trip', cls: 'Keter', place: 'A lake (name and county redacted)', lat: 45.9, lon: -93.6, loc: 'estimate',
+    text: 'Bodies float in a lake, and anyone who sees them is sure they know them, from a school field trip they cannot remember. The article itself tries to persuade you to go back.',
+    authors: 'djkaktus', img: { src: 'assets/scp/SCP-2316.jpg', credit: 'djkaktus, from a photo by Peter Lewis (CC0)', license: 'CC BY-SA 3.0' } },
+  { n: '3000', name: 'Anantashesha', cls: 'Thaumiel', place: 'Bay of Bengal', lat: 17.0, lon: 88.5, loc: 'story',
+    text: 'A moray-like serpent hundreds of kilometres long, lying deep in the Bay of Bengal. Getting close erases who you are; the Foundation harvests a chemical from it to erase memories.',
+    authors: 'A Random Day, djkaktus and Joreth', img: { src: 'assets/scp/SCP-3000.jpg', credit: 'djkaktus, from photos by Jens Petersen and Bernard Dupont', license: 'CC BY-SA 3.0' } },
+  { n: '3008', name: 'A Perfectly Normal, Regular Old IKEA', cls: 'Euclid', place: 'A former IKEA store (location not given)', lat: 56.55, lon: 14.14, loc: 'estimate',
+    text: 'Wander far enough into this former IKEA and you are in an endless one: no exits, shifting daylight and faceless staff who turn hostile when the lights go out. (Placed, for fun, in IKEA’s home town.)',
+    authors: 'Mortos', censor: 'STORE CLOSED', shape: 'shelves' }
+].map(s => ({ ...s, id: 'SCP-' + s.n, url: 'https://scp-wiki.wikidot.com/scp-' + s.n.toLowerCase() }));

@@ -16,6 +16,7 @@
       <li><div class="lg-swatches">${swatches}</div><span>A case. Colour shows its ${byOutcome ? 'outcome' : 'category'}. Click for the details.</span></li>
       <li><svg viewBox="0 0 28 14" aria-hidden="true"><line x1="3" y1="11" x2="22" y2="4" stroke="#9a9a9a" stroke-width="1"/><circle cx="3" cy="11" r="1.8" fill="#9a9a9a"/><rect x="18.5" y="0.5" width="7" height="7" transform="rotate(45 22 4)" fill="#9a9a9a"/></svg><span>Cases close together are fanned out; the small dot marks the real spot.</span></li>
       <li><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#c4ced1" fill-opacity=".18" stroke="#c4ced1" stroke-opacity=".6"/></svg><span><b>Grey circle:</b> official records released by the U.S. government for that place. Bigger means more records. Click to read them on the side.</span></li>
+      ${window.ATLAS_SCP_LAYER?.isOn() ? `<li class="lg-scp"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 13.6 4.75v6.5L8 14.5 2.4 11.25v-6.5Z" fill="#0b0b0b" stroke="#e0574c" stroke-dasharray="2 1.2"/></svg><span><b>Dashed hexagon:</b> SCP Foundation <b>fiction</b>, not a real report. Fainter outline means the location is an estimate.</span></li>` : ''}
     </ul>`;
   }
   function setOpen(open) {
@@ -28,5 +29,6 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { setOpen(false); link.focus(); } });
   stage.append(box);
   addEventListener('atlas:render', draw);
+  addEventListener('atlas:scp', draw);
   draw();
 })();
