@@ -94,10 +94,21 @@ Official archive records are drawn at the place each release names, using a fixe
 
 Added 3 December 2026: Magenta, Italy, 1933 ("Mussolini's UFO" / Gabinetto RS/33), from the Italian Wikipedia article "Incidente di Magenta" (https://it.wikipedia.org/wiki/Incidente_di_Magenta). English Wikipedia has no article on it. The entry is marked unverified: the story rests on documents that surfaced in 1996, which historians and CICAP judge probable modern forgeries.
 
+Added 3 December 2026, regional cases missing from the English list (each links the article used):
+- Florence, Italy, 1954 (stadium crowd, "angel hair"): Italian Wikipedia, "Avvistamenti di UFO in Italia", section 1954.
+- Broad Haven, Wales, 1977: English Wikipedia, "Broad Haven", section on the Welsh Triangle.
+- Utsuro-bune, Japan, 1803: English Wikipedia, "Utsuro-bune".
+- Trindade Island, Brazil, 1958: Portuguese Wikipedia, "Caso da Ilha da Trindade".
+- Corporal Valdés, Chile, 1977: Spanish Wikipedia, "Caso Cabo Valdés".
+- Kofu, Japan, 1975: Japanese Wikipedia, "甲府事件".
+- Tully, Australia, 1966: English Wikipedia, "UFO sightings in Australia".
+- Coyame, Mexico, 1974: English Wikipedia, "UFO sightings in Mexico".
+- Route 35 / Bahía Blanca, Argentina, 1962: English Wikipedia, "UFO sightings in Argentina".
+Still missing, because no Wikipedia article in any language covers them in enough detail: Boianai (1959), RB-47 (1957), Coyne helicopter (1973), Delphos (1971), Allagash (1976), Cosford (1993) and Dalnegorsk (1986). They need another public source, such as the Condon Report.
+
 Wikipedia is a tertiary source. For serious work, follow its references to the primary documents.
 
 Hynek classes and evidence tags are Atlas's own reading of each account, for filtering. They describe what was reported, not what was proven.
 
-Not yet in the catalog because English Wikipedia has no article to cite: Boianai/Father Gill (Papua New Guinea, 1959), the RB-47 radar case (1957), the Coyne helicopter (Ohio, 1973), Delphos (Kansas, 1971), the Allagash abductions (1976), Broad Haven school (Wales, 1977), Cosford (1993) and Dalnegorsk Height 611 (1986). Each needs another reliable source first.
 
 Images: 25 public-domain or freely licensed files (CC0, CC BY, CC BY-SA) from Wikimedia Commons, stored as small thumbnails in assets/cases with credit, licence and file-page link (case-images.js). Non-free and generic images were left out.

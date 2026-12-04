@@ -6,7 +6,7 @@ New in v1.1:
 
 
 New in v1.0:
-- World catalog: 72 more notable cases, 71 from Wikipedia's list of reported UFO sightings plus Magenta, Italy, 1933 from Italian Wikipedia (Clonmacnoise c. 740 to Campo Largo 2026), for 120 in all. Each links its Wikipedia article, which carries the references; summaries are original paraphrases (world-cases.js).
+- World catalog: 81 more notable cases: 71 from Wikipedia's list of reported UFO sightings, plus 10 regional cases from Italian, Portuguese, Spanish and Japanese Wikipedia and English country articles (Clonmacnoise c. 740 to Campo Largo 2026), for 129 in all. Each links its Wikipedia article, which carries the references; summaries are original paraphrases (world-cases.js).
 - Every case now has a Hynek class (NL, DD, RV, CE1–CE4, plus crash/retrieval claims) and evidence tags (radar, photo, film, physical trace, injuries, EM effects, pilot/military/police witnesses, mass sighting, official inquiry).
 - Investigator filters: class, evidence (all selected must apply) and distance from a spot on the map or from you (location needs https or localhost).
 - Search matches every word in any order and ignores accents and punctuation; US state abbreviations work ("roswell nm").
