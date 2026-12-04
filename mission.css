@@ -1,0 +1,72 @@
+/* Mission control layout (v1.1): one screen, three columns, no page scroll. Active only when
+   layout.js adds body.mission (wide screens, unless "Classic layout" is chosen). */
+.header-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.layout-toggle{font-size:10px;border:1px solid var(--line);border-radius:3px;padding:7px 11px;color:var(--muted);background:transparent;white-space:nowrap}
+.layout-toggle:hover{color:var(--text);border-color:#555}
+.rail-head{display:none}
+header .version{margin-left:0}
+
+body.mission{overflow:hidden}
+body.mission header{height:56px;gap:34px;padding:0 20px}
+body.mission header .brand small{display:none}
+body.mission header nav button{padding-top:0;padding-bottom:0}
+body.mission .header-tools .theme-switcher>span{display:none}
+body.mission .header-tools .theme-switcher button{padding:6px 9px}
+body.mission main{padding:0;max-width:none;margin:0}
+body.mission .intro,body.mission footer{display:none}
+body.mission .mission-grid{display:grid;grid-template-columns:292px minmax(0,1fr) 410px;grid-template-rows:minmax(0,1fr);gap:12px;height:calc(100vh - 57px);padding:12px;box-sizing:border-box}
+body.mission[data-view=archive] .mission-grid{display:none}
+body.mission[data-view=archive]{overflow:auto}
+body.mission[data-view=archive] main{padding:24px 38px;max-width:1500px;margin:0 auto}
+body.mission[data-view=archive] footer{display:flex}
+body.mission .workspace:not([hidden]){display:contents}
+
+/* Left rail: every filter, stacked. */
+body.mission .rail{min-height:0;overflow:auto;scrollbar-width:thin;border:1px solid var(--line);border-radius:5px;background:var(--panel);padding:0 14px 14px}
+body.mission .rail-head{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:2;background:var(--panel);padding:13px 0 10px;border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}
+body.mission .rail>*:not(.rail-head){margin:0;padding:12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
+body.mission .rail>*:last-child{border-bottom:0}
+body.mission .layer-bar{flex-direction:column;align-items:stretch;gap:8px}
+body.mission .layer-choices{display:grid;grid-template-columns:1fr;gap:5px}
+body.mission .layer-choices button{width:100%;text-align:left}
+body.mission .layer-bar p{text-align:left;max-width:none}
+body.mission .toolbar{flex-direction:column-reverse;align-items:stretch;gap:10px}
+body.mission .toolbar .search{width:auto;max-width:none;min-width:0;box-sizing:border-box}
+body.mission .investigator summary{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+body.mission .categories{display:grid;grid-template-columns:1fr;gap:3px}
+body.mission .category{justify-content:flex-start;width:100%;padding:8px 10px}
+body.mission .outcome-bar{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+body.mission .outcomes{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+body.mission .outcomes button{justify-content:flex-start}
+body.mission .outcomes button:first-child{grid-column:1/-1}
+body.mission .outcome-chart{width:100%;max-width:none;margin:0}
+body.mission .color-toggle{margin:0}
+body.mission .investigator summary{padding-bottom:4px}
+body.mission .inv-row{display:block;padding:8px 0}
+body.mission .inv-label{display:block;margin-bottom:6px}
+body.mission .inv-chips{gap:4px}
+body.mission .inv-chip{font-size:10px;padding:5px 7px}
+body.mission .near-controls{flex-wrap:wrap;gap:5px}
+body.mission .view-facts{flex-direction:column;align-items:flex-start;gap:5px}
+
+/* Centre: the map fills the column; the timeline is docked under it. */
+body.mission .map-panel{min-height:0;display:flex;flex-direction:column}
+body.mission .map-heading{padding:12px 16px 4px}
+body.mission .map-heading h2{font-size:17px;white-space:nowrap}
+body.mission .map-stage{flex:1 1 auto;min-height:0;aspect-ratio:auto;margin-top:2px}
+body.mission .timeline{flex:0 0 auto;margin:0 12px 0;padding-top:10px;padding-bottom:8px}
+body.mission .histogram{height:34px}
+body.mission .map-footer{flex:0 0 auto;padding-top:7px;padding-bottom:7px}
+body.mission .tour-card{max-width:340px}
+
+/* The centre column scrolls: the map fills it, the official-archive spotlight waits below. */
+body.mission .left-column{min-height:0;overflow-y:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:12px}
+body.mission .left-column>.map-panel{flex:0 0 100%;height:100%}
+body.mission .left-column>.archive-panel{flex:0 0 auto}
+
+/* Right: tabs on top; the case list, then the dossier, scroll inside the panel. */
+body.mission .right-column{position:static;top:auto;align-self:stretch;max-height:none;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+body.mission .right-column>.side-tabs{flex:0 0 auto}
+body.mission .right-column .report-panel,body.mission .right-column .popular-panel{flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto}
+body.mission .right-column .report-list{max-height:36vh}
+@media(max-width:1399px){body.mission .mission-grid{grid-template-columns:258px minmax(0,1fr) 346px;gap:10px;padding:10px}body.mission header{gap:22px}body.mission .map-heading{flex-wrap:wrap;gap:6px}}

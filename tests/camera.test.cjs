@@ -1,0 +1,4 @@
+const test=require('node:test'),assert=require('node:assert/strict'),Camera=require('../camera.js');
+test('Camera keeps zoom anchored at the selected world point',()=>{const c=new Camera();c.zoomTo(2,[600,200]);assert.deepEqual(c.view(),[300,100,500,270]);assert.equal(c.zoom,2);});
+test('Panning and focus stay inside the world bounds',()=>{const c=new Camera();c.focus([995,535],4);assert.deepEqual(c.view(),[750,405,250,135]);c.pan(1e6,1e6);assert.deepEqual(c.view(),[750,405,250,135]);c.pan(-1e6,-1e6);assert.deepEqual(c.view(),[0,0,250,135]);});
+test('Zoom bounds and reset restore the complete world',()=>{const c=new Camera();c.zoomTo(20);assert.equal(c.zoom,4);c.zoomTo(.1);assert.deepEqual(c.view(),[0,0,1000,540]);c.focus([400,200],3).pan(30,20).reset();assert.deepEqual(c.view(),[0,0,1000,540]);});

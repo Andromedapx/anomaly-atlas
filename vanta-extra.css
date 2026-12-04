@@ -1,0 +1,23 @@
+/* Vanta: hand tweaks on top of the generated vanta.css. Pure black;
+   neutral greys for the interface, colour kept only for data (categories and outcomes). */
+html[data-theme=vanta]{--bg:#000;--panel:#080808;--line:#262626;--text:#ededed;--muted:#a0a0a0;--mint:#d1d1d1;color-scheme:dark}
+html[data-theme=vanta] body{background:#000}
+html[data-theme=vanta] header{background:#000;border-color:#1c1c1c}
+html[data-theme=vanta] :is(.map-panel,.report-panel,.popular-panel,.library,.archive-panel,.timeline,.investigator,.tour-card,dialog){background:#060606;border-color:#222}
+html[data-theme=vanta] .map-stage{background:radial-gradient(ellipse at 48% 40%,#ffffff07,transparent 72%)}
+html[data-theme=vanta] #land path{fill:#121212;stroke:#3d3d3d}
+html[data-theme=vanta] #countryBorders path{stroke:#333;opacity:.7}
+html[data-theme=vanta] #grid path{stroke:#161616;opacity:.8}
+html[data-theme=vanta] .intro h1 em{color:#d6d6d6}
+html[data-theme=vanta] .detail{background:linear-gradient(140deg,#0e0e0e,#050505 65%);border-top-color:#333}
+html[data-theme=vanta] .report.selected{background:#121212;border-left-color:#d1d1d1}
+html[data-theme=vanta] .report:hover{background:#0f0f0f}
+html[data-theme=vanta] :is(.tour-button,.tour-next,.near-controls .inv-chip.active,.inv-chip.active){background:#d1d1d1;color:#0a0a0a;border-color:#d1d1d1}
+html[data-theme=vanta] .theme-switcher button[aria-pressed=true]{background:#1a1a1a;border-color:#555;color:#f2f2f2}
+html[data-theme=vanta] .histogram span{background:#5a5a5a}
+html[data-theme=vanta] .histogram span.dim{background:#1d1d1d}
+html[data-theme=vanta] input[type=range]{accent-color:#d1d1d1}
+html[data-theme=vanta] .status-dot{background:#d1d1d1;box-shadow:0 0 9px #d1d1d140}
+html[data-theme=vanta] ::selection{background:#ffffff30}
+html[data-theme=vanta] dialog::backdrop{background:#000000e0}
+.vanta-swatch{background:#000;border-color:#777!important}

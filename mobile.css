@@ -1,0 +1,78 @@
+/* Phone layout (v0.8). Loaded last; everything here is scoped to narrow screens.
+   Order on phones: header, compact intro, filters, map, case list, archive panel.
+   Case details open in a slide-up sheet instead of sitting under the list. */
+@media (max-width:700px){
+  main{padding:0 12px}
+
+  /* Compact intro: title, one line of tools. The layer note repeats the badge, so it goes. */
+  .intro{padding:16px 0 12px;display:block}
+  .intro h1{font-size:24px;margin:8px 0 4px}
+  .intro p{font-size:11px}
+  .intro-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+  .intro-tools .demo-badge{display:none}
+  .theme-switcher>span{display:none}
+  .theme-switcher button{padding:7px 10px}
+  .layer-bar{padding-bottom:10px}
+  .layer-bar p{display:none}
+  .layer-choices button{padding:9px 10px}
+
+  /* Filters: one swipeable row of chips, search below. */
+  .toolbar{display:block;padding:10px 0}
+  .categories{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .categories::-webkit-scrollbar{display:none}
+  .category{flex:0 0 auto;padding:9px 11px;font-size:11px;border-color:var(--line)}
+  .search{width:100%;min-width:0;margin-top:10px;padding:10px 12px}
+  .search input{font-size:16px} /* 16px stops iOS zooming into the field */
+  .search kbd{display:none}
+  .view-facts{padding:8px 0 10px}
+
+  /* Single column: map, then the case list, then the archive carousel. */
+  .workspace{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+  .left-column{display:contents}
+  .left-column>.map-panel{order:1}
+  .right-column{order:2;position:static;width:100%;min-width:0}
+  .left-column>.archive-panel{order:3}
+
+  /* Map runs edge to edge at the world's own shape, so nothing is letterboxed. */
+  .map-panel{margin:0 -12px;border-radius:0;border-inline:0}
+  .map-heading{display:flex;align-items:center;padding:12px 14px 4px}
+  .map-heading h2{font-size:15px}
+  .map-heading .eyebrow{display:none}
+  .map-stage,.map-stage svg{aspect-ratio:1000/540;width:100%;margin:0}
+  .map-stage svg{height:auto}
+  #map{touch-action:pan-y}
+  #map.can-pan{touch-action:none}
+  .map-controls{left:8px;bottom:8px;flex-direction:row}
+  .map-controls button{width:36px;height:32px}
+  .map-controls button+button{border-top:0;border-left:1px solid #304146}
+  .map-key{font-size:9px;right:10px;bottom:8px;max-width:50%}
+  .timeline{padding:14px}
+  .timeline input[type=range]{height:24px;margin:6px 0}
+
+  /* Case list: taller rows to tap, no inner detail panel. */
+  .right-column .report-panel{max-height:none}
+  .right-column .report-list{max-height:62vh}
+  .report{padding-block:14px}
+  .side-tabs button{padding:12px 6px;font-size:12px}
+
+  /* Details: a sheet that slides up from the bottom. */
+  .report-panel .detail{position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:82vh;overflow-y:auto;overscroll-behavior:contain;
+    border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;padding:0 18px calc(20px + env(safe-area-inset-bottom));
+    box-shadow:0 -12px 40px #000a;transform:translateY(105%);transition:transform .28s ease;visibility:hidden}
+  body.sheet-open .report-panel .detail{transform:none;visibility:visible}
+  .sheet-bar{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;margin:0 -18px 6px;padding:8px 10px 6px 18px;background:inherit;background:var(--panel,#0b1116)}
+  .sheet-grip{position:absolute;left:50%;top:6px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:#4a5a63}
+  .sheet-bar span{font-size:9px;letter-spacing:1.5px;color:var(--muted);padding-top:10px}
+  .sheet-close{width:40px;height:40px;font-size:24px;line-height:1;color:var(--text)}
+  .sheet-backdrop{position:fixed;inset:0;z-index:55;background:#000;opacity:0;pointer-events:none;transition:opacity .28s}
+  body.sheet-open .sheet-backdrop{opacity:.55;pointer-events:auto}
+  body.sheet-open{overflow:hidden}
+  .detail .focus-case{min-height:40px;padding-inline:14px}
+  .detail .evidence-links a{display:inline-block;padding:8px 0}
+  .detail h2{font-size:21px}
+  .detail-summary,.context-note p{font-size:13px;line-height:1.65}
+  .detail-stats dd{font-size:11px}
+}
+@media (max-width:700px) and (prefers-reduced-motion:reduce){
+  .report-panel .detail,.sheet-backdrop{transition:none}
+}
