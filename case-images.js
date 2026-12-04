@@ -1,4 +1,4 @@
-/* Case images (v1.0, 52 images since v1.2): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
+/* Case images (v1.0, 56 images since v1.3): public-domain or freely licensed files from Wikimedia Commons / Wikipedia, saved as small thumbnails.
    Each keeps its credit, licence and file page. */
 window.ATLAS_CASE_IMAGES={
 "SRC-EMILCIN-1978": {
@@ -364,5 +364,33 @@ window.ATLAS_CASE_IMAGES={
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:Project_Blue_Book_report_-_1957-11-7229541-VicinityLevelland-Texas.pdf",
 "caption": "First page of the Project Blue Book Levelland file"
+},
+"SRC-RB47-1957": {
+"src": "assets/cases/RB47-1957.jpg",
+"credit": "U.S. Air Force photo",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_RB-47H_USAF.jpg",
+"caption": "An RB-47H, the type of aircraft the crew flew"
+},
+"SRC-BOIANAI-1959": {
+"src": "assets/cases/BOIANAI-1959.jpg",
+"credit": "Special Collections from Callaghan NSW, Australia",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:All_Saints_Church,_Boianai,_Papua_New_Guinea_(9602443073).jpg",
+"caption": "All Saints Church at the Boianai mission"
+},
+"SRC-COSFORD-1993": {
+"src": "assets/cases/COSFORD-1993.jpg",
+"credit": "John Chorley",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Traffic_Control_Tower_and_Hangar_2_at_RAF_Cosford_-_geograph.org.uk_-_519141.jpg",
+"caption": "The control tower at RAF Cosford"
+},
+"SRC-DALNEGORSK-1986": {
+"src": "assets/cases/DALNEGORSK-1986.jpg",
+"credit": "Романвер",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Dalnegorsk_center.jpg",
+"caption": "Dalnegorsk, the town beside Height 611"
 }
 };

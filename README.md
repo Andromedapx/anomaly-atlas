@@ -1,4 +1,9 @@
-# Anomaly Atlas v1.2
+# Anomaly Atlas v1.3
+
+New in v1.3:
+- **Seven more classic cases** (147 in all): Boianai 1959, RB-47 1957, Coyne helicopter 1973, Delphos 1971, Allagash 1976, Cosford 1993 and Dalnegorsk (Height 611) 1986. Sources: the Condon Report, local news (Richland Source, High Plains Public Radio) and the Russian Wikipedia.
+- Four more freely licensed photos (56 in all).
+
 
 New in v1.2:
 - **Map legend** (`legend.js`): explains the coloured diamonds, the fanned-out markers and the grey circles (official U.S. archive records). Open by default on wide screens, closed on phones; remembered.

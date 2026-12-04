@@ -104,7 +104,7 @@ Added 3 December 2026, regional cases missing from the English list (each links 
 - Tully, Australia, 1966: English Wikipedia, "UFO sightings in Australia".
 - Coyame, Mexico, 1974: English Wikipedia, "UFO sightings in Mexico".
 - Route 35 / Bahía Blanca, Argentina, 1962: English Wikipedia, "UFO sightings in Argentina".
-Still missing, because no Wikipedia article in any language covers them in enough detail: Boianai (1959), RB-47 (1957), Coyne helicopter (1973), Delphos (1971), Allagash (1976), Cosford (1993) and Dalnegorsk (1986). They need another public source, such as the Condon Report.
+Added in v1.3 from other public sources: Boianai (1959; English Wikipedia, Australian ufology), RB-47 (1957; Condon Report Case 5), Coyne helicopter (1973; Richland Source), Delphos (1971; High Plains Public Radio), Allagash (1976; English Wikipedia, Raymond E. Fowler), Cosford (1993; English Wikipedia, UFO sightings in the United Kingdom) and Dalnegorsk (1986; Russian Wikipedia). News-sourced entries say their claims are not independently verified.
 
 Added in v1.2 (more-cases.js), each with its own source:
 - Nazca "mummies" (English Wikipedia, "Jaime Maussan"), Marfa lights, Min Min light, Naga fireball, Brown Mountain lights, Paulding Light, Skinwalker Ranch, Dover Demon, Chupacabra (English Wikipedia articles of those names).

@@ -1,11 +1,12 @@
 'use strict';
-/* More cases (v1.2): recent viral cases, famous "light" phenomena and two cryptids. Each names
+/* More cases (v1.2): recent viral cases, famous "light" phenomena and two cryptids, plus seven classic cases sourced from the Condon Report, news and encyclopedias (v1.3). Each names
    its own source. Wikipedia entries link the article used; the two newest cases have no
    encyclopedia article yet, so they cite news reports and say plainly that nothing is verified. */
 (() => {
   const W = 'https://en.wikipedia.org/wiki/';
   const wp = (t, extra = {}) => ({ source: 'Wikipedia', sourceUrl: W + encodeURIComponent(t.replace(/ /g, '_')), provenance: 'Encyclopedia summary', sourceType: 'Encyclopedia article · cited references inside', ...extra });
   const news = (name, url) => ({ source: name, sourceUrl: url, provenance: 'News report', sourceType: 'News coverage · claims not independently verified' });
+  const study = (name, url, prov, type) => ({ source: name, sourceUrl: url, provenance: prov, sourceType: type });
   const add = [
     { id: 'NAZCA-2017', cat: 'uap', title: 'The Nazca “mummies”', place: 'Nazca region, Ica, Peru', lat: -14.83, lon: -74.94, year: 2017, dateLabel: '2017 · shown to Mexico’s Congress 12 Sep 2023',
       status: 'Likely hoax · Peruvian prosecutors: manufactured dolls', hynek: 'CR', evidence: ['physical'],
@@ -22,6 +23,41 @@
       summary: 'Infrared video, said to be from a U.S. base in Iraq, shows a jellyfish-shaped object drifting over the base and changing temperature. Filmmaker Jeremy Corbell released it in January 2024.',
       assessment: 'The Pentagon has not commented on it. A former Marine said it was a “ghost story” on base and dated it to 2017; a tethered balloon has been suggested but not confirmed.',
       ...news('Global News', 'https://globalnews.ca/news/10216527/jellyfish-ufo-iraq-video-uap') },
+    { id: 'BOIANAI-1959', cat: 'uap', title: 'Father Gill’s visitors at Boianai', place: 'Anglican mission, Boianai, Papua New Guinea', lat: -10.13, lon: 149.85, year: 1959, dateLabel: '26–27 Jun 1959',
+      status: 'Disputed · sceptics proposed bright planets; witnesses rejected it', hynek: 'CE3', evidence: ['entity', 'multiple'],
+      summary: 'Anglican priest William Gill and about 38 mission villagers reported a lit, hovering craft with figures on top. When Gill waved, the figures seemed to wave back.',
+      assessment: 'Astronomer Donald Menzel argued they saw Venus through Gill’s short-sighted eyes. J. Allen Hynek visited Papua in 1973, interviewed witnesses and found the account hard to dismiss.',
+      ...wp('Australian ufology') },
+    { id: 'RB47-1957', cat: 'uap', title: 'The RB-47 radar-visual encounter', place: 'Mississippi to Texas, United States (route approximate)', lat: 32.3, lon: -92.5, year: 1957, dateLabel: '17 Jul 1957 (Condon Report: “Fall 1957”)',
+      status: 'Unresolved · Condon Report left it unidentified', hynek: 'RV', evidence: ['radar', 'pilot', 'military', 'official'],
+      summary: 'A USAF RB-47 electronic-intelligence crew tracked a glowing light that also showed on the plane’s radar receivers and on ground radar, keeping pace for over an hour.',
+      assessment: 'The Condon Report (Case 5) found no Blue Book record and called it unidentified. Later analysts suggested an airliner plus a ground radar signal; no explanation is agreed.',
+      ...study('Condon Report (1968), Case 5', 'https://files.ncas.org/condon/text/case05.htm', 'Official scientific study', 'U.S. Air Force–funded study · case write-up') },
+    { id: 'COYNE-1973', cat: 'uap', title: 'The Coyne helicopter incident', place: 'Near Mansfield, Ohio, United States', lat: 40.76, lon: -82.52, year: 1973, dateLabel: '18 Oct 1973',
+      status: 'Unresolved · Philip Klass proposed an Orionid fireball', hynek: 'CE1', evidence: ['pilot', 'military', 'ee', 'multiple'],
+      summary: 'An Army Reserve UH-1 crew under Capt. Lawrence Coyne said a cigar-shaped object with a red light raced toward them, paused overhead and pulled the helicopter upward. The radio and compass misbehaved.',
+      assessment: 'Ground witnesses reported a light at the same time. Sceptic Philip Klass blamed a bright meteor of the Orionid shower; others note the long duration does not fit a meteor.',
+      ...news('Richland Source', 'https://www.richlandsource.com/2022/04/29/out-of-this-world-coyne-incident-focused-ufo-attention-on-north-central-ohio-in-1973/') },
+    { id: 'DELPHOS-1971', cat: 'uap', title: 'The Delphos ring', place: 'Johnson farm, near Delphos, Kansas, United States', lat: 39.27, lon: -97.77, year: 1971, dateLabel: '2 Nov 1971',
+      status: 'Unresolved · glowing ring of water-repellent soil; fungus or hoax suggested', hynek: 'CE2', evidence: ['trace'],
+      summary: 'Sixteen-year-old Ronald Johnson said a lit object hovered near the family’s sheep pen and flew off, leaving a glowing ring on the ground. The local paper photographed it.',
+      assessment: 'The soil in the ring stayed water-repellent for years. Sceptics suggest a fungal growth or a staged ring; a 2020 Kansas State team reproduced the water-repellence but not its cause.',
+      ...news('High Plains Public Radio', 'https://www.hppr.org/hppr-arts-culture-history/2016-01-14/rural-kansas-once-ufo-hot-spot') },
+    { id: 'ALLAGASH-1976', cat: 'uap', title: 'The Allagash abductions', place: 'Eagle Lake, Allagash Wilderness Waterway, Maine, United States', lat: 46.33, lon: -69.35, year: 1976, dateLabel: 'Aug 1976 · hypnosis 1988–89',
+      status: 'Disputed · abduction recalled under hypnosis; one witness later doubted it', hynek: 'CE4', evidence: ['multiple', 'entity'],
+      summary: 'Four men on a canoe trip saw a bright light over the lake and lost track of time. Twelve years later, under hypnosis, they described being taken aboard and examined.',
+      assessment: 'The account rests on regression hypnosis, which can create false memories. In 2016 one of the four said he did not believe the abduction happened.',
+      ...wp('Raymond E. Fowler') },
+    { id: 'COSFORD-1993', cat: 'uap', title: 'The Cosford incident', place: 'RAF Cosford and RAF Shawbury, Shropshire, England', lat: 52.64, lon: -2.31, year: 1993, dateLabel: '30–31 Mar 1993',
+      status: 'Likely explained · Russian rocket re-entry, then a police helicopter', hynek: 'NL', evidence: ['military', 'mass', 'official'],
+      summary: 'Bright lights in a triangle were seen across western England and Ireland, including by guards at RAF Cosford and a meteorologist at RAF Shawbury. The Ministry of Defence investigated.',
+      assessment: 'Analysis tied the main wave to the re-entry of a Russian rocket body; a later sighting was a police helicopter. It was raised in the House of Lords in 1998.',
+      ...wp('UFO sightings in the United Kingdom') },
+    { id: 'DALNEGORSK-1986', cat: 'uap', title: 'Height 611 (the “Russian Roswell”)', place: 'Height 611 (Mount Izvestkovaya), Dalnegorsk, Primorsky Krai, Russia', lat: 44.56, lon: 135.57, year: 1986, dateLabel: '29 Jan 1986',
+      status: 'Disputed · possibly a reconnaissance balloon that self-destructed', hynek: 'CR', evidence: ['physical', 'multiple'],
+      summary: 'A small glowing red ball flew silently and crashed into a hill near Dalnegorsk, starting a fire. Locals gathered lead droplets, black beads and a fine metal “mesh”.',
+      assessment: 'No craft or bodies were found. Press reports of exotic metals came from unnamed researchers; one explanation is a drifting spy balloon fitted with a self-destruct charge.',
+      ...study('Russian Wikipedia', 'https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%BF%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82', 'Encyclopedia summary', 'Encyclopedia article (Russian) · cited references inside') },
     { id: 'MARFA', cat: 'unexplained', title: 'The Marfa lights', place: 'Near Marfa, Texas, United States', lat: 30.25, lon: -103.88, year: 1957, dateLabel: 'Reported since the 1950s',
       status: 'Explained · distant car headlights bent by warm desert air', hynek: 'NL', evidence: ['multiple'],
       summary: 'Glowing balls of light seen on the horizon east of Marfa, now watched from a roadside viewing area.',
@@ -63,7 +99,7 @@
       assessment: 'No creature was ever found. Investigated “chupacabras” in Mexico and the U.S. turned out to be dogs and coyotes with severe mange.',
       ...wp('Chupacabra') }
   ];
-  for (const c of add) window.ATLAS_CASES.push({ ...c, id: 'SRC-' + c.id, wiki: c.source === 'Wikipedia' ? c.sourceUrl : undefined,
+  for (const c of add) window.ATLAS_CASES.push({ ...c, id: 'SRC-' + c.id, wiki: /Wikipedia$/.test(c.source) ? c.sourceUrl : undefined,
     precision: 'Approximate locator for the place named; not a precise site.', reviewed: '3 Dec 2026', synthetic: false });
   window.ATLAS_CASES.sort((a, b) => (b.year ?? -1) - (a.year ?? -1) || a.title.localeCompare(b.title));
   const years = window.ATLAS_CASES.map(c => c.year).filter(y => y !== null);
