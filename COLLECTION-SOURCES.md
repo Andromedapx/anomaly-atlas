@@ -92,6 +92,8 @@ Official archive records are drawn at the place each release names, using a fixe
 
 71 cases come from Wikipedia's "List of reported UFO sightings" (https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings) and the case articles it links. Article text, coordinates and image licences were read through the Wikipedia API on 3 December 2026. Each entry links its article; the article carries the primary references. Summaries are short original paraphrases, and statuses follow the balance of the article (official findings, skeptical explanations, ufologists' view). Two entries point at a country list because the case has no article of its own: Valensole 1965 (UFO sightings in France) and Campeche 2004 (UFO sightings in Mexico).
 
+Added 3 December 2026: Magenta, Italy, 1933 ("Mussolini's UFO" / Gabinetto RS/33), from the Italian Wikipedia article "Incidente di Magenta" (https://it.wikipedia.org/wiki/Incidente_di_Magenta). English Wikipedia has no article on it. The entry is marked unverified: the story rests on documents that surfaced in 1996, which historians and CICAP judge probable modern forgeries.
+
 Wikipedia is a tertiary source. For serious work, follow its references to the primary documents.
 
 Hynek classes and evidence tags are Atlas's own reading of each account, for filtering. They describe what was reported, not what was proven.
