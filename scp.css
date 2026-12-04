@@ -35,4 +35,7 @@
 .scp-credit a{color:#ff9b8f}
 @media(max-width:700px){.scp-card{position:fixed;left:10px;right:10px;bottom:10px;width:auto;max-height:70vh;z-index:60}}
 body.touring .scp-card{display:none}
+/* SCP mode: only the SCP files stay on the map */
+body.scp-on #markers,body.scp-on #archiveDots,body.scp-on #nearLayer,body.scp-on .signal-preview,body.scp-on .map-count{display:none!important}
+body.scp-on #archiveToggle{opacity:.4;pointer-events:none}
 .lg-scp svg{width:14px;height:14px}

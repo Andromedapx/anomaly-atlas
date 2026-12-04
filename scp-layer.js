@@ -15,8 +15,8 @@
   // Toggle button, next to Archive records.
   const toggle = document.createElement('button');
   toggle.id = 'scpToggle'; toggle.className = 'map-tool scp-toggle';
-  toggle.title = 'Show SCP Foundation fiction on the map (not real reports)';
-  toggle.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 13.6 4.75v6.5L8 14.5 2.4 11.25v-6.5Z"/></svg>Fiction · SCP <span>${list.length}</span>`;
+  toggle.title = 'Show only SCP Foundation files (collaborative fiction, not real reports)';
+  toggle.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 13.6 4.75v6.5L8 14.5 2.4 11.25v-6.5Z"/></svg>SCP <span>${list.length}</span>`;
   $('archiveToggle').after(toggle);
 
   // Marker layer, under the real case markers.
@@ -38,11 +38,11 @@
     layer.innerHTML = '';
     layer.style.display = on ? '' : 'none';
     if (!on) return;
-    const z = camera.zoom, r = 5.2 / z;
+    const z = camera.zoom, r = 7 / z;
     for (const g of Object.values(groups)) {
       g.forEach((s, i) => {
         let [x, y] = project([s.lon, s.lat]);
-        if (g.length > 1) { const a = 2 * Math.PI * i / g.length - Math.PI / 2, d = 12 / z; x += d * Math.cos(a); y += d * Math.sin(a); }
+        if (g.length > 1) { const a = 2 * Math.PI * i / g.length - Math.PI / 2, d = 16 / z; x += d * Math.cos(a); y += d * Math.sin(a); }
         const m = document.createElementNS(ns, 'g');
         m.setAttribute('class', `scp-marker loc-${s.loc}`); m.setAttribute('transform', `translate(${x} ${y})`);
         m.setAttribute('tabindex', '0'); m.setAttribute('role', 'button'); m.dataset.scp = s.id;
