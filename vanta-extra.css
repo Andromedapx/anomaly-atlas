@@ -26,4 +26,4 @@ html[data-theme=vanta] #playTimeline:hover{background:#fff}
 html[data-theme=vanta] #playTimeline[aria-pressed=true]{background:transparent;color:#ededed;border-color:#d1d1d1;box-shadow:0 0 0 3px #ffffff1c}
 html[data-theme=vanta] #playTimeline.play-cta{animation-name:play-pulse-vanta}
 @keyframes play-pulse-vanta{0%{box-shadow:0 0 0 0 #ffffff55}70%{box-shadow:0 0 0 9px #ffffff00}100%{box-shadow:0 0 0 0 #ffffff00}}
-html[data-theme=vanta] .map-legend{background:#050505e8;border-color:#262626}
+html[data-theme=vanta] .map-legend .lg-panel,html[data-theme=vanta] .map-legend .lg-link{background:#050505ee;border-color:#262626}
