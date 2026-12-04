@@ -39,10 +39,7 @@ body.touring .scp-card{display:none}
 body.scp-on #markers,body.scp-on #archiveDots,body.scp-on #nearLayer,body.scp-on .signal-preview,body.scp-on .map-count{display:none!important}
 body.scp-on #archiveToggle{opacity:.4;pointer-events:none}
 .lg-scp svg{width:14px;height:14px}
-/* SCP in red: the toggle always, and the whole map outline while SCP mode is on */
+/* SCP toggle in red */
 .scp-toggle,html[data-theme] .scp-toggle{color:#e0574c;border-color:#e0574c66}
 .scp-toggle svg{stroke:#e0574c}
 .scp-toggle span{color:#e0574c}
-html body.scp-on #land path{stroke:#e0574c!important;fill:#140a09!important;transition:stroke .4s,fill .4s}
-html body.scp-on #land .texture{fill:none!important;stroke:none!important}
-html body.scp-on #countryBorders path{stroke:#e0574c!important;opacity:.55!important}
