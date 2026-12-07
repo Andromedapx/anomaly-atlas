@@ -43,3 +43,7 @@ body.scp-on #archiveToggle{opacity:.4;pointer-events:none}
 .scp-toggle,html[data-theme] .scp-toggle{color:#e0574c;border-color:#e0574c66}
 .scp-toggle svg{stroke:#e0574c}
 .scp-toggle span{color:#e0574c}
+/* v1.6.3: SCP switched on is unmistakable in the classic themes too (solid red, like the design themes). */
+html:is([data-theme=vanta],[data-theme=midnight],[data-theme=original]) .scp-toggle.active{background:#e0574c;color:#fff;border-color:#e0574c;box-shadow:0 0 14px #e0574c55}
+html:is([data-theme=vanta],[data-theme=midnight],[data-theme=original]) .scp-toggle.active svg{stroke:#fff}
+html:is([data-theme=vanta],[data-theme=midnight],[data-theme=original]) .scp-toggle.active span{color:#fff;opacity:.8}
