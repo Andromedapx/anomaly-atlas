@@ -1,0 +1,145 @@
+/* v1.6 design themes: hand tweaks on top of the generated design-themes.css.
+   Field guide = a printed explorer's atlas (paper, ink, stamp red, serif display).
+   Bento = rounded product tiles (warm grey, white cards, black controls, lime highlight, dark map tile).
+   Night signal = a phosphor console (black-green, dot-matrix land, radar sweep, Geist Mono).
+   The layout (Mission control, Classic, phone) is the atlas's own; only the look changes. */
+
+/* ---------- shared: readable type for the three design themes ---------- */
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.eyebrow,.report-meta,.category-tag,.detail-id,.detail-stats dt,.detail-bottom,.map-corner,.map-key,.category .count,.timeline-axis,.version){font-size:11px}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.category,.report p,.detail-location,.detail-stats dd,.map-tool,.inv-chip,.outcomes button,.feed-tools :is(select,button)){font-size:12.5px}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .report h3{font-size:14.5px}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .detail-summary{font-size:14px;line-height:1.6}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .intro p{font-size:14px}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.view-facts,.range-label,.color-toggle,.map-count,.layer-bar p,.brand small,.map-footer,footer){font-size:11.5px}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .theme-switcher select{font-size:12.5px;padding:7px 10px}
+html:is([data-theme=guide],[data-theme=bento]) .hatch-bg{fill:var(--land-fill)}
+html:is([data-theme=guide],[data-theme=bento]) .hatch-line{stroke:var(--land-line);stroke-width:.45}
+
+/* ================= FIELD GUIDE ================= */
+html[data-theme=guide]{color-scheme:light;--land-fill:#d9cbab;--land-line:#8b7a58;--ink:#1c1813;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;font-family:"Inter Tight","Segoe UI",Arial,sans-serif}
+html[data-theme=guide] body{background:#efe7d6;color:#1c1813}
+html[data-theme=guide] header{background:#efe7d6;border-bottom:1px solid #1c1813}
+html[data-theme=guide] .brand{font-family:var(--serif);letter-spacing:.02em}
+html[data-theme=guide] .brand>span{font-size:26px;font-weight:400;letter-spacing:.04em}
+html[data-theme=guide] .brand-mark{color:#b42d1a;border-color:#b42d1a}
+html[data-theme=guide] :is(.eyebrow,.report-meta,.category-tag,.detail-id,.detail-stats dt,.version,.map-corner,.timeline-axis,.rail-head){font-family:var(--mono)}
+html[data-theme=guide] :is(.intro h1,.map-heading h2,.feed-heading h2,.detail h2,.archive-head h2,dialog h2,.library h2,.popular-panel h2){font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+html[data-theme=guide] .intro h1{font-size:clamp(40px,6vw,76px);line-height:1.02}
+html[data-theme=guide] .intro h1 em{color:#b42d1a;font-style:italic;font-family:var(--serif)}
+html[data-theme=guide] .map-heading h2,html[data-theme=guide] .feed-heading h2{font-size:25px;white-space:nowrap}
+html[data-theme=guide] .detail h2{font-size:32px;line-height:1.08}
+html[data-theme=guide] .report h3{font-family:var(--serif);font-size:19px;font-weight:400}
+html[data-theme=guide] :is(.map-panel,.report-panel,body.mission .rail,.archive-panel,.popular-panel,.library,.timeline,.investigator,dialog,.tour-card){background:#f8f2e4;border-color:#1c1813;border-radius:0}
+html[data-theme=guide] .map-panel{box-shadow:0 0 0 3px #efe7d6,0 0 0 4px #1c1813}
+html[data-theme=guide] .map-stage{background:#ece2cb}
+html[data-theme=guide] #land path{fill:url(#hatchLand);stroke:#6d5f45;stroke-width:.7}
+html[data-theme=guide] #countryBorders path{stroke:#9c8b68;opacity:.7}
+html[data-theme=guide] #grid path{stroke:#b9a885;stroke-dasharray:2 3;opacity:.6}
+html[data-theme=guide] .map-ocean{color:#8b7a58;font-family:var(--serif);font-style:italic;letter-spacing:.3em;opacity:.8}
+html[data-theme=guide] #markers{filter:saturate(1.15)}
+html[data-theme=guide] :is(.category,.inv-chip,.map-tool,.outcomes button,.layer-choices button,.timeline-actions button,.feed-tools :is(select,button),.map-controls){border-radius:2px}
+html[data-theme=guide] .category.active,html[data-theme=guide] .layer-choices button[aria-pressed=true]{background:#1c1813;color:#f8f2e4;border-color:#1c1813}
+html[data-theme=guide] .category.active .count{color:#d9cbab}
+html[data-theme=guide] .report{border-top:1px dotted #9c8b68}
+html[data-theme=guide] .report.selected{background:#f1dfc9;border-left-color:#b42d1a}
+html[data-theme=guide] .report:hover{background:#f3ead6}
+html[data-theme=guide] .detail{background:#f8f2e4;border-top:3px double #1c1813}
+html[data-theme=guide] .context-note{border-left-color:#b42d1a}
+html[data-theme=guide] .histogram span{background:#1c1813}
+html[data-theme=guide] .histogram span.dim{background:#d3c4a2}
+html[data-theme=guide] :is(.tour-button,.play-cta,.tour-next){background:#b42d1a;color:#fff8ec;border-color:#b42d1a}
+html[data-theme=guide] .search{background:#fffaf0;border-color:#1c1813}
+html[data-theme=guide] .search input::placeholder{color:#7d725f}
+html[data-theme=guide] footer{border-top:3px double #1c1813}
+
+/* ================= BENTO ================= */
+html[data-theme=bento]{color-scheme:light;--land-fill:#334153;--land-line:#334153;--display:"Bricolage Grotesque","Inter Tight",system-ui,sans-serif;--lime:#c6ef3a;font-family:"Inter Tight","Segoe UI",Arial,sans-serif}
+html[data-theme=bento] body{background:#e8e6df;color:#0e0e0f}
+html[data-theme=bento] header{background:#e8e6df;border-bottom:0}
+html[data-theme=bento] .brand>span{font-family:var(--display);font-weight:800;letter-spacing:-.01em}
+html[data-theme=bento] .brand-mark{color:#0e0e0f;border-color:#0e0e0f}
+html[data-theme=bento] :is(.intro h1,.map-heading h2,.feed-heading h2,.detail h2,.archive-head h2,dialog h2,.library h2,.popular-panel h2){font-family:var(--display);font-weight:800;letter-spacing:-.03em}
+html[data-theme=bento] .intro{background:var(--lime);border-radius:24px;padding:24px 26px;margin-top:14px;color:#0e0e0f}
+html[data-theme=bento] .intro :is(p,.eyebrow){color:#36400f}
+html[data-theme=bento] .intro h1 em{font-family:inherit;font-weight:inherit;font-style:normal;color:#0e0e0f;opacity:.55}
+html[data-theme=bento] .intro .demo-badge{background:#ffffff8c;border-color:#0e0e0f26}
+html[data-theme=bento] .intro .theme-switcher select{background:#fff;border-color:#0e0e0f33}
+html[data-theme=bento] :is(.map-panel,.report-panel,body.mission .rail,.archive-panel,.popular-panel,.library,.timeline,.investigator,dialog,.tour-card){background:#fff;border:1px solid #dcdad2;border-radius:24px}
+html[data-theme=bento] .timeline{background:#f4f3ef;border:0;border-radius:18px}
+html[data-theme=bento] .map-panel{overflow:hidden}
+html[data-theme=bento] .map-stage{background:#0d1116;border-radius:18px;margin:0 12px}
+html[data-theme=bento] #land path{fill:#334153;stroke:#43546a;stroke-width:.5}
+html[data-theme=bento] #countryBorders path{stroke:#1f2833;opacity:.9}
+html[data-theme=bento] #grid path{stroke:#ffffff0d}
+html[data-theme=bento] .map-ocean{color:#6b7a8c}
+html[data-theme=bento] :is(.map-corner,.map-key){color:#9aa7b6}
+html[data-theme=bento] .map-controls{background:#1b222b;border-color:#2b3541;border-radius:12px;overflow:hidden}
+html[data-theme=bento] .map-controls button{color:#e9eef3;border-color:#2b3541}
+html[data-theme=bento] :is(.category,.inv-chip,.map-tool,.outcomes button,.layer-choices button,.timeline-actions button,.feed-tools :is(select,button),.search,.theme-switcher select){border-radius:12px}
+html[data-theme=bento] .category.active,html[data-theme=bento] .layer-choices button[aria-pressed=true],html[data-theme=bento] .inv-chip.active{background:#0e0e0f;color:#fff;border-color:#0e0e0f}
+html[data-theme=bento] .category.active .count{color:#c6ef3a}
+html[data-theme=bento] :is(.tour-button,.play-cta,.tour-next){background:var(--lime);color:#0e0e0f;border-color:var(--lime);border-radius:12px}
+html[data-theme=bento] .report{border-top-color:#eeede8}
+html[data-theme=bento] .report.selected{background:#f3fbd9;border-left-color:#0e0e0f}
+html[data-theme=bento] .report:hover{background:#f6f5f1}
+html[data-theme=bento] .detail{background:#fff;border-top:1px solid #eeede8}
+html[data-theme=bento] .detail h2{font-size:28px;line-height:1.05}
+html[data-theme=bento] .report h3{font-family:var(--display);font-weight:700}
+html[data-theme=bento] .histogram span{background:#0e0e0f;border-radius:4px 4px 0 0}
+html[data-theme=bento] .histogram span.dim{background:#d9d7cf}
+html[data-theme=bento] .search{background:#fff;border-color:#dcdad2}
+html[data-theme=bento] .side-tabs button[aria-selected=true],html[data-theme=bento] .side-tabs .active{background:#0e0e0f;color:#fff;border-radius:12px}
+
+/* ================= NIGHT SIGNAL ================= */
+html[data-theme=signal]{color-scheme:dark;--mono:"Geist Mono",ui-monospace,monospace;font-family:"Geist","Segoe UI",Arial,sans-serif}
+html[data-theme=signal] body{background:#040806}
+html[data-theme=signal] header{background:#040806;border-bottom-color:#18382a}
+html[data-theme=signal] .brand-mark{color:#57f2a0;border-color:#57f2a0;box-shadow:0 0 18px #57f2a055}
+html[data-theme=signal] :is(.eyebrow,.report-meta,.category-tag,.detail-id,.detail-stats,.version,.map-corner,.map-key,.timeline-axis,.rail-head,.map-count,.category .count,.zoom-readout,#rangeLabel){font-family:var(--mono)}
+html[data-theme=signal] :is(.intro h1,.map-heading h2,.feed-heading h2,.detail h2){font-weight:600;letter-spacing:-.02em}
+html[data-theme=signal] .intro h1 em{color:#57f2a0;font-style:normal;font-family:inherit;font-weight:inherit}
+html[data-theme=signal] :is(.map-panel,.report-panel,body.mission .rail,.archive-panel,.popular-panel,.library,.timeline,.investigator,dialog,.tour-card){background:#07100c;border-color:#18382a}
+html[data-theme=signal] .map-stage{background:radial-gradient(ellipse at 50% 45%,#0a1f15,#030705 70%);position:relative;overflow:hidden}
+html[data-theme=signal] .dot-land{fill:#2f9b69}
+html[data-theme=signal] #land path{fill:url(#dotLand);stroke:#1d6b47;stroke-width:.35}
+html[data-theme=signal] #countryBorders path{stroke:#174d34;opacity:.6}
+html[data-theme=signal] #grid path{stroke:#57f2a012}
+html[data-theme=signal] .map-ocean{color:#3f7a5d}
+html[data-theme=signal] .map-stage::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,#0000002e 0 1px,transparent 1px 3px)}
+html[data-theme=signal] .map-stage::after{content:"";position:absolute;left:50%;top:50%;width:200vmax;height:200vmax;margin:-100vmax 0 0 -100vmax;z-index:1;pointer-events:none;
+  background:conic-gradient(from 0deg,transparent 0 312deg,#57f2a01a 356deg,#57f2a038 360deg);animation:signalSweep 7s linear infinite}
+@keyframes signalSweep{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html[data-theme=signal] .map-stage::after{animation:none;display:none}}
+html[data-theme=signal] :is(.map-controls,.map-key,.map-corner,.signal-preview,.scp-card){z-index:3}
+html[data-theme=signal] #markers{filter:drop-shadow(0 0 2px #57f2a066)}
+html[data-theme=signal] .category.active,html[data-theme=signal] .layer-choices button[aria-pressed=true],html[data-theme=signal] .inv-chip.active{background:#0d2a1d;color:#d9f7e6;border-color:#57f2a0}
+html[data-theme=signal] :is(.tour-button,.play-cta,.tour-next){background:#57f2a0;color:#03130b;border-color:#57f2a0;box-shadow:0 0 18px #57f2a040}
+html[data-theme=signal] .report.selected{background:#0b2118;border-left-color:#57f2a0}
+html[data-theme=signal] .report:hover{background:#0a1a13}
+html[data-theme=signal] .detail{background:linear-gradient(160deg,#0a1a13,#050a08 70%);border-top-color:#1f4a37}
+html[data-theme=signal] .histogram span{background:#2f9b69}
+html[data-theme=signal] .histogram span.dim{background:#10281d}
+html[data-theme=signal] .search{background:#050c09;border-color:#18382a}
+
+/* ---------- phones ---------- */
+@media (max-width:700px){
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .intro h1{font-size:34px;line-height:1.05}
+  html[data-theme=guide] .intro h1{font-size:40px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.eyebrow,.report-meta,.category-tag,.map-key,.timeline-axis,.detail-id,.detail-stats dt){font-size:11.5px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.category,.layer-choices button,.map-tool,.timeline-actions button,.inv-chip){font-size:13px;min-height:40px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .report h3{font-size:16px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .report p{font-size:13px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .detail-summary{font-size:15px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .detail-location{font-size:13.5px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .map-controls button{width:42px;height:38px}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) .theme-switcher select{min-height:40px;font-size:14px}
+  html[data-theme=guide] .detail h2{font-size:30px}
+  html[data-theme=guide] .feed-heading h2{font-size:24px}
+  html[data-theme=signal] .map-key{font-family:inherit}
+  html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.view-facts,.range-label,.color-toggle,.map-count){font-size:12.5px}
+  html[data-theme=bento] .intro{padding:20px;border-radius:20px}
+  html[data-theme=bento] .map-stage{margin:0;border-radius:0}
+  html[data-theme=bento] .map-panel{border-radius:20px;margin:0}
+  html[data-theme=guide] .map-panel{box-shadow:none}
+  html:is([data-theme=guide],[data-theme=bento]) .report-panel .detail{box-shadow:0 -12px 40px #0000003d}
+}

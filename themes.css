@@ -68,3 +68,5 @@ html[data-theme=midnight] .archive-foot a{color:#b3cdd0}
 html[data-theme=midnight] footer{color:#8a9aa5}
 html[data-theme=midnight] .footer-dim{color:#82919c}
 @media(max-width:850px){.intro-tools{flex-shrink:0}.theme-switcher>span{display:none}}@media(max-width:560px){.intro-tools{align-items:flex-start;gap:12px}.theme-switcher>span{display:inline}.theme-switcher button{padding:8px 12px}.intro-tools .demo-badge{margin-top:17px}}
+
+.theme-switcher select{font:inherit;font-size:11px;border:1px solid var(--line);border-radius:3px;padding:7px 8px;color:var(--text);background:var(--bg);cursor:pointer}

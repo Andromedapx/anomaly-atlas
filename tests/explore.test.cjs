@@ -57,3 +57,17 @@ test('v1.1: Vanta is the default theme and the Mission control layout is wired i
   const vanta = fs.readFileSync(path.join(root, 'vanta.css'), 'utf8');
   assert.ok(!/--uap:/.test(vanta));
 });
+
+test('v1.6: design themes are selectable and Vanta stays the default', () => {
+  const fs = require('fs'), path = require('path'), root = path.join(__dirname, '..');
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const theme = fs.readFileSync(path.join(root, 'theme.js'), 'utf8');
+  for (const t of ['vanta', 'midnight', 'original', 'guide', 'bento', 'signal']) {
+    assert.ok(html.includes(`<option value="${t}">`), t + ' in the Appearance drop-down');
+    assert.ok(theme.includes(`${t}: '#`), t + ' allowed by theme.js');
+  }
+  for (const f of ['design-themes.css', 'design-themes-extra.css']) { assert.ok(html.includes(`"${f}"`), f + ' linked'); assert.ok(fs.existsSync(path.join(root, f)), f + ' exists'); }
+  assert.match(theme, /saved \|\| 'vanta'/);
+  const css = fs.readFileSync(path.join(root, 'design-themes.css'), 'utf8');
+  for (const t of ['guide', 'bento', 'signal']) assert.ok(css.includes(`html[data-theme=${t}]{--bg:`), t + ' generated');
+});
