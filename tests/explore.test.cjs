@@ -51,7 +51,7 @@ test('v1.1: Vanta is the default theme and the Mission control layout is wired i
   const fs = require('fs'), path = require('path'), root = path.join(__dirname, '..');
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.match(html, /<html lang="en" data-theme="vanta">/);
-  for (const f of ['vanta.css', 'vanta-extra.css', 'mission.css', 'layout.js']) { assert.ok(html.includes(`"${f}"`), f + ' linked'); assert.ok(fs.existsSync(path.join(root, f)), f + ' exists'); }
+  for (const f of ['vanta.css', 'vanta-extra.css', 'mission.css', 'layout.js']) { assert.ok((html.includes(`"${f}"`) || html.includes(`"${f}?v=`)), f + ' linked'); assert.ok(fs.existsSync(path.join(root, f)), f + ' exists'); }
   assert.match(fs.readFileSync(path.join(root, 'theme.js'), 'utf8'), /saved \|\| 'vanta'/);
   // Data colours survive the greyscale conversion.
   const vanta = fs.readFileSync(path.join(root, 'vanta.css'), 'utf8');
@@ -66,7 +66,7 @@ test('v1.6: design themes are selectable and Vanta stays the default', () => {
     assert.ok(html.includes(`<option value="${t}">`), t + ' in the Appearance drop-down');
     assert.ok(theme.includes(`${t}: '#`), t + ' allowed by theme.js');
   }
-  for (const f of ['design-themes.css', 'design-themes-extra.css']) { assert.ok(html.includes(`"${f}"`), f + ' linked'); assert.ok(fs.existsSync(path.join(root, f)), f + ' exists'); }
+  for (const f of ['design-themes.css', 'design-themes-extra.css']) { assert.ok((html.includes(`"${f}"`) || html.includes(`"${f}?v=`)), f + ' linked'); assert.ok(fs.existsSync(path.join(root, f)), f + ' exists'); }
   assert.match(theme, /saved \|\| 'vanta'/);
   const css = fs.readFileSync(path.join(root, 'design-themes.css'), 'utf8');
   for (const t of ['guide', 'bento', 'signal']) assert.ok(css.includes(`html[data-theme=${t}]{--bg:`), t + ' generated');
