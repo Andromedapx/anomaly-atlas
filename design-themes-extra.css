@@ -143,3 +143,48 @@ html[data-theme=signal] .search{background:#050c09;border-color:#18382a}
   html[data-theme=guide] .map-panel{box-shadow:none}
   html:is([data-theme=guide],[data-theme=bento]) .report-panel .detail{box-shadow:0 -12px 40px #0000003d}
 }
+
+/* ---------- toggle buttons: a clear "on" state (v1.6.2) ----------
+   On = filled. Hover only on devices that really hover, so a tap on a phone
+   doesn't leave a button looking switched on. Applies to Guided tour (while a
+   tour runs), SCP, Archive records, Play history and Decade view. */
+html[data-theme=bento] .tour-button:hover{background:var(--lime);border-color:var(--lime);color:#0e0e0f}
+@media (hover:hover){
+  html[data-theme=bento] .tour-button:hover{background:#b4e01c;border-color:#b4e01c}
+  html[data-theme=bento] .map-tool:not(.tour-button):hover{background:#f1f0ea}
+}
+html:is([data-theme=guide],[data-theme=bento],[data-theme=signal]) :is(.map-tool,#playTimeline,#decadeMode){transition:background-color .15s,color .15s,border-color .15s,box-shadow .15s}
+
+/* Field guide: on = solid ink (red for SCP), like a stamped tab */
+html[data-theme=guide] :is(.archive-toggle[aria-pressed=true],#decadeMode[aria-pressed=true]){background:#1c1813;color:#f8f2e4;border-color:#1c1813}
+html[data-theme=guide] .archive-toggle[aria-pressed=true] i{background:#f8f2e4;opacity:1}
+html[data-theme=guide] .archive-toggle[aria-pressed=true] span{color:#d9cbab;opacity:1}
+html[data-theme=guide] :is(body.touring #startTour,#playTimeline[aria-pressed=true]){background:#1c1813;color:#f8f2e4;border-color:#1c1813;box-shadow:inset 0 0 0 2px #b42d1a}
+html[data-theme=guide] .scp-toggle{background:transparent;color:#b42d1a;border-color:#b42d1a80}
+html[data-theme=guide] .scp-toggle.active{background:#b42d1a;color:#fff8ec;border-color:#b42d1a}
+html[data-theme=guide] .scp-toggle.active :is(svg){stroke:#fff8ec}
+html[data-theme=guide] .scp-toggle.active span{color:#fff8ec;opacity:.85}
+
+/* Bento: on = black pill (lime text for the tour, red for SCP) */
+html[data-theme=bento] :is(.archive-toggle[aria-pressed=true],#decadeMode[aria-pressed=true]){background:#0e0e0f;color:#fff;border-color:#0e0e0f}
+html[data-theme=bento] .archive-toggle[aria-pressed=true] i{background:var(--lime);opacity:1}
+html[data-theme=bento] .archive-toggle[aria-pressed=true] span{color:#c9c8c1;opacity:1}
+html[data-theme=bento] :is(body.touring #startTour,#playTimeline[aria-pressed=true]){background:#0e0e0f;color:var(--lime);border-color:#0e0e0f}
+html[data-theme=bento] .scp-toggle{background:#fff;color:#c4261c;border-color:#f0b9b4}
+html[data-theme=bento] .scp-toggle.active{background:#e0574c;color:#fff;border-color:#e0574c}
+html[data-theme=bento] .scp-toggle.active svg{stroke:#fff}
+html[data-theme=bento] .scp-toggle.active span{color:#fff;opacity:.85}
+
+/* Night signal: on = lit up with a glow (red for SCP); the tour flips to an outline while running */
+html[data-theme=signal] :is(.archive-toggle[aria-pressed=true],#decadeMode[aria-pressed=true]){background:#57f2a0;color:#03130b;border-color:#57f2a0;box-shadow:0 0 14px #57f2a055}
+html[data-theme=signal] .archive-toggle[aria-pressed=true] i{background:#03130b;opacity:1}
+html[data-theme=signal] .archive-toggle[aria-pressed=true] span{color:#03130b;opacity:.7}
+html[data-theme=signal] :is(body.touring #startTour,#playTimeline[aria-pressed=true]){background:#04130c;color:#57f2a0;border-color:#57f2a0;box-shadow:0 0 0 1px #57f2a0,0 0 16px #57f2a055}
+html[data-theme=signal] .scp-toggle{background:transparent;color:#ff7a70;border-color:#ff5f5666}
+html[data-theme=signal] .scp-toggle.active{background:#ff5f56;color:#1a0503;border-color:#ff5f56;box-shadow:0 0 16px #ff5f5666}
+html[data-theme=signal] .scp-toggle.active svg{stroke:#1a0503}
+html[data-theme=signal] .scp-toggle.active span{color:#1a0503;opacity:.8}
+html[data-theme=bento] #playTimeline:hover{background:var(--lime);border-color:var(--lime);color:#0e0e0f}
+@media (hover:hover){html[data-theme=bento] #playTimeline:not([aria-pressed=true]):hover{background:#b4e01c;border-color:#b4e01c}}
+/* Bento: Play history is lime at rest (the base #playTimeline rule outranks .play-cta) */
+html[data-theme=bento] #playTimeline{background:var(--lime);border-color:var(--lime);color:#0e0e0f}
