@@ -8,7 +8,9 @@ test('Every archive location is on the map or deliberately left off',()=>{
   const offMap=new Set(['N/A','Not disclosed','Various','Moon','Low Earth Orbit','Low-Earth Orbit','Cislunar Space','Pacific Time Zone','']);
   for(const [lon,lat] of Object.values(places)){assert.ok(lon>=-180&&lon<=180&&lat>=-90&&lat<=90);}
   for(const target of Object.values(aliases))assert.ok(places[target],`alias target ${target}`);
-  const data=JSON.parse(fs.readFileSync(path.join(root,'runtime-data/latest.json'),'utf8'));
+  // runtime-data/ is only on the machine that runs the server; the public repo checks its saved archive snapshot.
+  const live=path.join(root,'runtime-data/latest.json');
+  const data=JSON.parse(fs.readFileSync(fs.existsSync(live)?live:path.join(root,'archive-seed.json'),'utf8'));
   const missing=[...new Set(data.records.map(r=>String(r.location||'').trim()))].filter(l=>!offMap.has(l)&&!places[aliases[l]||l]);
   assert.deepEqual(missing,[]);
 });
